@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, cite this repository and the associated manuscript."
+title: "HOST-URM: Higher order interactions and equitable recovery in urban resilience models"
+type: software
+authors:
+  - family-names: Nie
+    given-names: Yaoqi
+  - family-names: Li
+    given-names: Yongsheng
+version: 1.0.0

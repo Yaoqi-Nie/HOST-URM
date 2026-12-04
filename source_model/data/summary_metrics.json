@@ -1,0 +1,263 @@
+{
+  "references": {
+    "note": "Reference metadata are checked separately in source_audit; this pipeline does not overwrite bibliography files."
+  },
+  "numerical_protocol": {
+    "transient_integrator": "stage-time and stage-feedback RK4",
+    "transient_dt_h": 0.125,
+    "event_knots_h": [
+      6,
+      8,
+      16,
+      34
+    ],
+    "post_shock_mean": "trapezoidal time average over 16--96 h",
+    "state_dimension": "2N; m and L algebraic",
+    "all_experiments_rerun": true,
+    "early_warning_integrator": "Euler with specified per-step process perturbations",
+    "early_warning_dt_h": 0.25,
+    "full_constant_stress_integrator": "Euler",
+    "full_constant_stress_dt_h": 0.35,
+    "reduced_constant_stress_integrator": "RK4",
+    "reduced_constant_stress_dt_h": 0.25,
+    "overload_ablation": "Only overload damage is disabled; algebraic accessibility and load are still computed and recorded."
+  },
+  "dimension_reduction": {
+    "n_cities": 36,
+    "r2": 0.9953404869582693,
+    "rmse": 0.014301645788407388,
+    "mean_abs_err": 0.008321772720285768
+  },
+  "hysteresis_widths": {
+    "Dyadic Baseline (lambda2=0)": 0.0,
+    "HOST-URM (Low Sponge, beta2=3.6)": 0.12500000000000006,
+    "HOST-URM (High Co-Exposure, beta2=5.2)": 0.3250000000000001,
+    "HOST-URM + Sponge Decoupling (f_NbS=0.65)": 0.0
+  },
+  "compound_hazards": {
+    "mean_severe_amplification": 3.1952562122441486,
+    "max_amplification": 4.484294847542909
+  },
+  "archetypes": {
+    "Polycentric Rail-Dense": {
+      "n_cities": 9,
+      "beta1_mean": 5.3832795371778195,
+      "beta1_sd": 0.2783254145449409,
+      "beta2_mean": 1.495746449861499,
+      "beta2_sd": 0.13279396721340087,
+      "f_nbs_mean": 0.46677852320271007,
+      "loss_single_mean": 0.08560998361584587,
+      "loss_single_sd": 0.01595787667739294,
+      "loss_compound_mean": 0.14071596056476907,
+      "loss_compound_sd": 0.030337498833022766,
+      "compound_amp_mean": 1.6440129572169382,
+      "T80_mean": 10.194444444444445,
+      "T80_censored_count": 0,
+      "RDG_mean": 0.08390469826910413,
+      "T80_recovered_mean": 10.194444444444445
+    },
+    "Monocentric Radial": {
+      "n_cities": 9,
+      "beta1_mean": 4.7672544294688235,
+      "beta1_sd": 0.26013864581615576,
+      "beta2_mean": 2.8116009995145523,
+      "beta2_sd": 0.27781249567750377,
+      "f_nbs_mean": 0.32331431826384105,
+      "loss_single_mean": 0.07513837379230728,
+      "loss_single_sd": 0.01620860140751721,
+      "loss_compound_mean": 0.1466749262924344,
+      "loss_compound_sd": 0.09277943273066339,
+      "compound_amp_mean": 1.8525208546738061,
+      "T80_mean": 10.819444444444445,
+      "T80_censored_count": 0,
+      "RDG_mean": 0.15578380234441683,
+      "T80_recovered_mean": 10.819444444444445
+    },
+    "Fragmented Coastal-Delta": {
+      "n_cities": 9,
+      "beta1_mean": 3.976231444744729,
+      "beta1_sd": 0.4659342741315022,
+      "beta2_mean": 4.309324858736789,
+      "beta2_sd": 0.40141344122839023,
+      "f_nbs_mean": 0.2885811786426692,
+      "loss_single_mean": 0.3591070021287424,
+      "loss_single_sd": 0.28645531202903124,
+      "loss_compound_mean": 0.6464837858687507,
+      "loss_compound_sd": 0.278827087336756,
+      "compound_amp_mean": 2.549660235225924,
+      "T80_mean": 37.68055555555556,
+      "T80_censored_count": 5,
+      "RDG_mean": 0.03845219058574018,
+      "T80_recovered_mean": 29.34375
+    },
+    "Sprawling Auto-Grid": {
+      "n_cities": 9,
+      "beta1_mean": 3.1542947668385093,
+      "beta1_sd": 0.19013814098542048,
+      "beta2_mean": 2.9901988332231904,
+      "beta2_sd": 0.2856697822377032,
+      "f_nbs_mean": 0.27340439178174325,
+      "loss_single_mean": 0.16705080571203312,
+      "loss_single_sd": 0.23211131997811107,
+      "loss_compound_mean": 0.7298716137057589,
+      "loss_compound_sd": 0.1792666829312133,
+      "compound_amp_mean": 7.212176400009339,
+      "T80_mean": 25.833333333333332,
+      "T80_censored_count": 6,
+      "RDG_mean": 0.014364000891858828,
+      "T80_recovered_mean": 44.75
+    }
+  },
+  "stats_tests": {
+    "p_frag_vs_poly_loss": 0.00020614740103084563,
+    "p_q1_vs_q5_lag": 0.00019958637419393712
+  },
+  "nyc_empirical_validation": {
+    "n_community_districts": 59,
+    "beta1": 4.5835945844209505,
+    "beta2": 4.011309683103257,
+    "spearman_rho_risk_vs_sim_deprivation": 0.33284138322196494,
+    "spearman_p_value": 0.010000832654085712,
+    "q1_mean_lag_unc": 21.666666666666668,
+    "q5_mean_lag_unc": 10.75,
+    "q1_mean_lag_bcmr": 19.177083333333332,
+    "q1_post_m_unc": 0.6127282629882017,
+    "q1_post_m_deg": 0.6410281946842058,
+    "q1_post_m_bcmr": 0.6490458582960171,
+    "top_desert_cds": [
+      "QN14",
+      "QN13",
+      "QN12",
+      "QN07",
+      "BK15"
+    ]
+  },
+  "early_warning": {
+    "tipping_time_h": 63.0,
+    "lead_time_ss_csdi_h": 28.0,
+    "lead_time_ar1_h": 0.0,
+    "roc_by_noise": {
+      "noise_0.01": {
+        "auc_ss_csdi": 1.0,
+        "auc_ar1": 0.94375,
+        "auc_tvar": 1.0
+      },
+      "noise_0.03": {
+        "auc_ss_csdi": 1.0,
+        "auc_ar1": 0.99375,
+        "auc_tvar": 1.0
+      },
+      "noise_0.06": {
+        "auc_ss_csdi": 1.0,
+        "auc_ar1": 0.9925,
+        "auc_tvar": 1.0
+      },
+      "noise_0.10": {
+        "auc_ss_csdi": 1.0,
+        "auc_ar1": 0.99375,
+        "auc_tvar": 1.0
+      }
+    }
+  },
+  "strategies": {
+    "Uncontrolled": {
+      "budget_U": 0.0,
+      "resilience_loss": 0.23981452867939645,
+      "loss_reduction_vs_unc_pct": 0.0,
+      "min_x": 0.20527359698384487,
+      "final_x": 0.9229433985733959,
+      "T80": 16.25,
+      "RDG": 0.1475418818028933,
+      "m_q1_min": 0.44396186452196423,
+      "max_ov_ratio": 1.6607622820066055,
+      "q1_lag": 20.125,
+      "q5_lag": 12.0
+    },
+    "Random NbS": {
+      "budget_U": 1.6,
+      "resilience_loss": 0.20154726347785132,
+      "loss_reduction_vs_unc_pct": 15.957025378017828,
+      "min_x": 0.2991645590103571,
+      "final_x": 0.9249063052220153,
+      "T80": 12.625,
+      "RDG": 0.1455847713247198,
+      "m_q1_min": 0.6771833209166248,
+      "max_ov_ratio": 1.428181110312332,
+      "q1_lag": 16.375,
+      "q5_lag": 12.875
+    },
+    "Degree-Centrality Grey": {
+      "budget_U": 1.6,
+      "resilience_loss": 0.20855050627605223,
+      "loss_reduction_vs_unc_pct": 13.036750765480313,
+      "min_x": 0.2914521360177267,
+      "final_x": 0.9243515064284765,
+      "T80": 13.875,
+      "RDG": 0.16292995782905373,
+      "m_q1_min": 0.6325190457111907,
+      "max_ov_ratio": 1.622069176914961,
+      "q1_lag": 17.875,
+      "q5_lag": 13.5
+    },
+    "Hyperedge Sponge Only": {
+      "budget_U": 1.6,
+      "resilience_loss": 0.20061039697601843,
+      "loss_reduction_vs_unc_pct": 16.3476883236667,
+      "min_x": 0.29761490849699673,
+      "final_x": 0.9248805810025643,
+      "T80": 12.375,
+      "RDG": 0.14248426003454084,
+      "m_q1_min": 0.6902235491403287,
+      "max_ov_ratio": 1.374048968336158,
+      "q1_lag": 16.0,
+      "q5_lag": 12.875
+    },
+    "BCMR": {
+      "budget_U": 1.6,
+      "resilience_loss": 0.19960354398038657,
+      "loss_reduction_vs_unc_pct": 16.767534861395823,
+      "min_x": 0.29342736354904814,
+      "final_x": 0.9249340503490322,
+      "T80": 11.5,
+      "RDG": 0.13507135528353698,
+      "m_q1_min": 0.7037075459560741,
+      "max_ov_ratio": 1.3409608769770984,
+      "q1_lag": 15.375,
+      "q5_lag": 12.625
+    }
+  },
+  "bcr_scenarios": [
+    {
+      "scenario": "10-yr Pluvial",
+      "bcr_grey": 0.026320665876044244,
+      "bcr_bcmr_sponge": 0.21540185089861252,
+      "loss_unc": 0.07951235601016822,
+      "loss_grey": 0.07791716413889281,
+      "loss_bcmr_sponge": 0.06767708947727742
+    },
+    {
+      "scenario": "50-yr Flood",
+      "bcr_grey": 0.32131643558790546,
+      "bcr_bcmr_sponge": 1.0372402444895863,
+      "loss_unc": 0.1903896020515836,
+      "loss_grey": 0.17091587868261962,
+      "loss_bcmr_sponge": 0.13339837982688105
+    },
+    {
+      "scenario": "100-yr Flood",
+      "bcr_grey": 3.663123807204836,
+      "bcr_bcmr_sponge": 4.015442021491188,
+      "loss_unc": 0.48635977237823086,
+      "loss_grey": 0.2643522689112711,
+      "loss_bcmr_sponge": 0.265731089878715
+    },
+    {
+      "scenario": "Compound Extreme",
+      "bcr_grey": 7.351908812727912,
+      "bcr_bcmr_sponge": 7.610359823469371,
+      "loss_unc": 0.7930295716943219,
+      "loss_grey": 0.3474593406199029,
+      "loss_bcmr_sponge": 0.3748779330421586
+    }
+  ]
+}

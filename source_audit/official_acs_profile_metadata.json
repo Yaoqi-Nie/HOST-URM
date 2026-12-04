@@ -1,0 +1,119 @@
+{
+  "id" : "kvuc-fg9b",
+  "name" : "Demographic, Social, Economic, and Housing Profiles by Community District/PUMA",
+  "assetType" : "href",
+  "attribution" : "Department of City Planning (DCP)",
+  "averageRating" : 20,
+  "category" : "City Government",
+  "createdAt" : 1312922489,
+  "description" : "Selected demographic, social, economic, and housing estimates data by community district/PUMA (Public Use Micro Data Sample Area). Three year estimates of population data from the Census Bureau's American Community Survey",
+  "diciBackend" : false,
+  "displayType" : "href",
+  "downloadCount" : 1953,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "indexUpdatedAt" : 1542208652,
+  "locked" : false,
+  "newBackend" : false,
+  "numberOfComments" : 2,
+  "oid" : 331143,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1312922489,
+  "publicationGroup" : 239297,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1312922489,
+  "tableId" : 239297,
+  "totalTimesRated" : 1,
+  "viewCount" : 21487,
+  "viewLastModified" : 1730298491,
+  "viewType" : "href",
+  "approvals" : [ {
+    "reviewedAt" : 1312922489,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 1063697,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1312922489,
+    "targetAudience" : "public",
+    "workflowId" : 2285,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "failureCount" : 0,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "5fuc-pqz2",
+      "displayName" : "NYC OpenData"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "attachments" : [ {
+      "filename" : "Demographic__Social__Economic__and_Housing_Profiles_by_Community_District_PUMA.xlsx",
+      "assetId" : "3fb2c501-0a01-4227-a747-194baeb58029",
+      "name" : "Demographic__Social__Economic__and_Housing_Profiles_by_Community_District_PUMA.xlsx"
+    } ],
+    "additionalAccessPoints" : [ {
+      "urls" : {
+        "page" : "https://www1.nyc.gov/site/planning/data-maps/nyc-population/american-community-survey.page"
+      }
+    } ],
+    "custom_fields" : {
+      "Update" : {
+        "Automation" : "N/A",
+        "Date Made Public" : "8/9/2011",
+        "Update Frequency" : "As needed"
+      },
+      "Legislative Compliance" : {
+        "Geo-coding Attached?" : ""
+      },
+      "Dataset Information" : {
+        "Agency" : "Department of City Planning (DCP)"
+      }
+    },
+    "accessPoints" : {
+      "page" : "https://www1.nyc.gov/site/planning/data-maps/nyc-population/american-community-survey.page"
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "5fuc-pqz2",
+    "displayName" : "NYC OpenData",
+    "profileImageUrlLarge" : "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName" : "NYC OpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "ratings" : {
+    "rating" : 20
+  },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "5fuc-pqz2",
+    "displayName" : "NYC OpenData",
+    "profileImageUrlLarge" : "/api/users/5fuc-pqz2/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/5fuc-pqz2/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/5fuc-pqz2/profile_images/TINY",
+    "screenName" : "NYC OpenData",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "jobs and economic mobility", "dcp", "public use micro data sample area", "census", "demographics", "population" ],
+  "flags" : [ "default", "ownerMayBeContacted" ]
+}

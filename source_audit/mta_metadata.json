@@ -1,0 +1,1367 @@
+{
+  "id" : "vxuj-8kew",
+  "name" : "MTA Daily Ridership Data: 2020 - 2025",
+  "assetType" : "dataset",
+  "attribution" : "Metropolitan Transportation Authority",
+  "attributionLink" : "https://www.mta.info/open-data",
+  "averageRating" : 0,
+  "category" : "Transportation",
+  "createdAt" : 1647301258,
+  "description" : "This deprecated dataset provides systemwide ridership and traffic estimates for subways (including the Staten Island Railway), buses, Long Island Rail Road, Metro-North Railroad, Access-A-Ride, and Bridges and Tunnels, beginning 3/1/2020, and provides a percentage comparison against a comparable pre-pandemic date.\n\nNext-day estimates for daily ridership, without the pre-pandemic comparison, are now provided at https://data.ny.gov/d/sayj-mze2",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 410373,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 39750970,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1689009636,
+  "publicationGroup" : 18616651,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1736550224,
+  "tableId" : 19203079,
+  "totalTimesRated" : 0,
+  "viewCount" : 262726,
+  "viewLastModified" : 1736869944,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1647453004,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 5616004,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1647453004,
+    "targetAudience" : "public",
+    "workflowId" : 2254,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1647453005,
+      "failureCount" : 0,
+      "startedAt" : 1647453004,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "28jg-4c4u",
+      "displayName" : "Open Data Administrator 1"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 577924590,
+    "name" : "Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "The date of travel (MM/DD/YYYY).",
+    "fieldName" : "date",
+    "position" : 1,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 141375606,
+    "cachedContents" : {
+      "non_null" : "1776",
+      "largest" : "2025-01-09T00:00:00.000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2022-11-04T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2021-10-28T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-10-12T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-04-02T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2023-07-31T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2021-12-02T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2023-09-14T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-03-01T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-09-21T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2024-10-14T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-07-05T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2023-02-05T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2024-11-05T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2024-11-26T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2022-08-31T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2022-01-17T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-11-26T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2021-08-05T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2022-02-20T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2023-09-09T00:00:00.000",
+        "count" : "1"
+      } ],
+      "smallest" : "2020-03-01T00:00:00.000",
+      "count" : "1776",
+      "cardinality" : "1776"
+    },
+    "format" : {
+      "view" : "date",
+      "align" : "center"
+    }
+  }, {
+    "id" : 577924591,
+    "name" : "Subways: Total Estimated Ridership",
+    "dataTypeName" : "number",
+    "description" : "The daily total estimated subway ridership.",
+    "fieldName" : "subways_total_estimated_ridership",
+    "position" : 2,
+    "renderTypeName" : "number",
+    "tableColumnId" : 141375605,
+    "cachedContents" : {
+      "non_null" : "1776",
+      "largest" : "5498809",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2519444",
+        "count" : "2"
+      }, {
+        "item" : "2393347",
+        "count" : "1"
+      }, {
+        "item" : "3699932",
+        "count" : "1"
+      }, {
+        "item" : "821265",
+        "count" : "1"
+      }, {
+        "item" : "3347754",
+        "count" : "1"
+      }, {
+        "item" : "1925768",
+        "count" : "1"
+      }, {
+        "item" : "3456868",
+        "count" : "1"
+      }, {
+        "item" : "3275433",
+        "count" : "1"
+      }, {
+        "item" : "2575630",
+        "count" : "1"
+      }, {
+        "item" : "1596195",
+        "count" : "1"
+      }, {
+        "item" : "1822812",
+        "count" : "1"
+      }, {
+        "item" : "554451",
+        "count" : "1"
+      }, {
+        "item" : "2212965",
+        "count" : "1"
+      }, {
+        "item" : "1947270",
+        "count" : "1"
+      }, {
+        "item" : "3372874",
+        "count" : "1"
+      }, {
+        "item" : "1701926",
+        "count" : "1"
+      }, {
+        "item" : "3502358",
+        "count" : "1"
+      }, {
+        "item" : "3303337",
+        "count" : "1"
+      }, {
+        "item" : "1770617",
+        "count" : "1"
+      }, {
+        "item" : "3774324",
+        "count" : "1"
+      } ],
+      "smallest" : "198399",
+      "count" : "1776",
+      "cardinality" : "1775"
+    },
+    "format" : {
+      "align" : "right"
+    }
+  }, {
+    "id" : 577924592,
+    "name" : "Subways: % of Comparable Pre-Pandemic Day",
+    "dataTypeName" : "number",
+    "description" : "The daily ridership estimate as a percentage of subway ridership on an equivalent day prior to the COVID-19 pandemic.",
+    "fieldName" : "subways_of_comparable_pre_pandemic_day",
+    "position" : 3,
+    "renderTypeName" : "number",
+    "tableColumnId" : 141375604,
+    "cachedContents" : {
+      "non_null" : "1776",
+      "largest" : "1.43",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.68",
+        "count" : "64"
+      }, {
+        "item" : "0.70",
+        "count" : "64"
+      }, {
+        "item" : "0.72",
+        "count" : "62"
+      }, {
+        "item" : "0.60",
+        "count" : "57"
+      }, {
+        "item" : "0.63",
+        "count" : "56"
+      }, {
+        "item" : "0.67",
+        "count" : "54"
+      }, {
+        "item" : "0.61",
+        "count" : "52"
+      }, {
+        "item" : "0.62",
+        "count" : "50"
+      }, {
+        "item" : "0.69",
+        "count" : "49"
+      }, {
+        "item" : "0.71",
+        "count" : "48"
+      }, {
+        "item" : "0.64",
+        "count" : "47"
+      }, {
+        "item" : "0.66",
+        "count" : "46"
+      }, {
+        "item" : "0.58",
+        "count" : "42"
+      }, {
+        "item" : "0.32",
+        "count" : "41"
+      }, {
+        "item" : "0.65",
+        "count" : "39"
+      }, {
+        "item" : "0.59",
+        "count" : "38"
+      }, {
+        "item" : "0.31",
+        "count" : "34"
+      }, {
+        "item" : "0.56",
+        "count" : "30"
+      }, {
+        "item" : "0.54",
+        "count" : "28"
+      }, {
+        "item" : "0.33",
+        "count" : "27"
+      } ],
+      "smallest" : "0.07",
+      "count" : "1776",
+      "cardinality" : "102"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "1",
+      "align" : "center"
+    }
+  }, {
+    "id" : 577924593,
+    "name" : "Buses: Total Estimated Ridership",
+    "dataTypeName" : "number",
+    "description" : "The daily total estimated bus ridership.",
+    "fieldName" : "buses_total_estimated_ridersip",
+    "position" : 4,
+    "renderTypeName" : "number",
+    "tableColumnId" : 141375603,
+    "cachedContents" : {
+      "non_null" : "1776",
+      "largest" : "2244515",
+      "null" : "0",
+      "top" : [ {
+        "item" : "8912",
+        "count" : "2"
+      }, {
+        "item" : "1519740",
+        "count" : "2"
+      }, {
+        "item" : "1441516",
+        "count" : "1"
+      }, {
+        "item" : "1456451",
+        "count" : "1"
+      }, {
+        "item" : "689020",
+        "count" : "1"
+      }, {
+        "item" : "484864",
+        "count" : "1"
+      }, {
+        "item" : "653413",
+        "count" : "1"
+      }, {
+        "item" : "1521975",
+        "count" : "1"
+      }, {
+        "item" : "1517502",
+        "count" : "1"
+      }, {
+        "item" : "1166953",
+        "count" : "1"
+      }, {
+        "item" : "1072887",
+        "count" : "1"
+      }, {
+        "item" : "1320693",
+        "count" : "1"
+      }, {
+        "item" : "1496105",
+        "count" : "1"
+      }, {
+        "item" : "1430672",
+        "count" : "1"
+      }, {
+        "item" : "1249085",
+        "count" : "1"
+      }, {
+        "item" : "1247209",
+        "count" : "1"
+      }, {
+        "item" : "1440429",
+        "count" : "1"
+      }, {
+        "item" : "1410676",
+        "count" : "1"
+      }, {
+        "item" : "1442803",
+        "count" : "1"
+      }, {
+        "item" : "34762",
+        "count" : "1"
+      } ],
+      "smallest" : "5498",
+      "count" : "1776",
+      "cardinality" : "1774"
+    },
+    "format" : {
+      "align" : "right"
+    }
+  }, {
+    "id" : 577924594,
+    "name" : "Buses: % of Comparable Pre-Pandemic Day",
+    "dataTypeName" : "number",
+    "description" : "The daily ridership estimate as a percentage of bus ridership on an equivalent day prior to the COVID-19 pandemic.",
+    "fieldName" : "buses_of_comparable_pre_pandemic_day",
+    "position" : 5,
+    "renderTypeName" : "number",
+    "tableColumnId" : 141375602,
+    "cachedContents" : {
+      "non_null" : "1776",
+      "largest" : "1.26",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.01",
+        "count" : "112"
+      }, {
+        "item" : "0.63",
+        "count" : "111"
+      }, {
+        "item" : "0.60",
+        "count" : "110"
+      }, {
+        "item" : "0.65",
+        "count" : "95"
+      }, {
+        "item" : "0.64",
+        "count" : "93"
+      }, {
+        "item" : "0.66",
+        "count" : "93"
+      }, {
+        "item" : "0.62",
+        "count" : "85"
+      }, {
+        "item" : "0.67",
+        "count" : "81"
+      }, {
+        "item" : "0.61",
+        "count" : "75"
+      }, {
+        "item" : "0.59",
+        "count" : "75"
+      }, {
+        "item" : "0.68",
+        "count" : "64"
+      }, {
+        "item" : "0.57",
+        "count" : "62"
+      }, {
+        "item" : "0.56",
+        "count" : "57"
+      }, {
+        "item" : "0.58",
+        "count" : "57"
+      }, {
+        "item" : "0.55",
+        "count" : "48"
+      }, {
+        "item" : "0.02",
+        "count" : "47"
+      }, {
+        "item" : "0.54",
+        "count" : "46"
+      }, {
+        "item" : "0.69",
+        "count" : "42"
+      }, {
+        "item" : "0.53",
+        "count" : "42"
+      }, {
+        "item" : "0.52",
+        "count" : "35"
+      } ],
+      "smallest" : "0.01",
+      "count" : "1776",
+      "cardinality" : "76"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "1",
+      "align" : "center"
+    }
+  }, {
+    "id" : 577924595,
+    "name" : "LIRR: Total Estimated Ridership",
+    "dataTypeName" : "number",
+    "description" : "The daily total estimated LIRR ridership. Blank value indicates that the ridership data was not or is not currently available or applicable.",
+    "fieldName" : "lirr_total_estimated_ridership",
+    "position" : 6,
+    "renderTypeName" : "number",
+    "tableColumnId" : 141385901,
+    "cachedContents" : {
+      "non_null" : "1776",
+      "largest" : "321569",
+      "null" : "0",
+      "top" : [ {
+        "item" : "68674",
+        "count" : "2"
+      }, {
+        "item" : "233588",
+        "count" : "2"
+      }, {
+        "item" : "58005",
+        "count" : "2"
+      }, {
+        "item" : "87401",
+        "count" : "2"
+      }, {
+        "item" : "167475",
+        "count" : "2"
+      }, {
+        "item" : "82140",
+        "count" : "2"
+      }, {
+        "item" : "212321",
+        "count" : "1"
+      }, {
+        "item" : "185332",
+        "count" : "1"
+      }, {
+        "item" : "240534",
+        "count" : "1"
+      }, {
+        "item" : "189487",
+        "count" : "1"
+      }, {
+        "item" : "86854",
+        "count" : "1"
+      }, {
+        "item" : "216674",
+        "count" : "1"
+      }, {
+        "item" : "142102",
+        "count" : "1"
+      }, {
+        "item" : "87376",
+        "count" : "1"
+      }, {
+        "item" : "156212",
+        "count" : "1"
+      }, {
+        "item" : "225125",
+        "count" : "1"
+      }, {
+        "item" : "153222",
+        "count" : "1"
+      }, {
+        "item" : "124376",
+        "count" : "1"
+      }, {
+        "item" : "211550",
+        "count" : "1"
+      }, {
+        "item" : "235487",
+        "count" : "1"
+      } ],
+      "smallest" : "1903",
+      "count" : "1776",
+      "cardinality" : "1770"
+    },
+    "format" : {
+      "align" : "right"
+    }
+  }, {
+    "id" : 577924596,
+    "name" : "LIRR: % of Comparable Pre-Pandemic Day",
+    "dataTypeName" : "number",
+    "description" : "The daily ridership estimate as a percentage of LIRR ridership on an equivalent day prior to the COVID-19 pandemic.",
+    "fieldName" : "lirr_of_comparable_pre_pandemic_day",
+    "position" : 7,
+    "renderTypeName" : "number",
+    "tableColumnId" : 141385900,
+    "cachedContents" : {
+      "non_null" : "1776",
+      "largest" : "2.57",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.77",
+        "count" : "41"
+      }, {
+        "item" : "0.72",
+        "count" : "40"
+      }, {
+        "item" : "0.24",
+        "count" : "38"
+      }, {
+        "item" : "0.76",
+        "count" : "36"
+      }, {
+        "item" : "0.28",
+        "count" : "35"
+      }, {
+        "item" : "0.78",
+        "count" : "34"
+      }, {
+        "item" : "0.69",
+        "count" : "34"
+      }, {
+        "item" : "0.75",
+        "count" : "33"
+      }, {
+        "item" : "0.27",
+        "count" : "33"
+      }, {
+        "item" : "0.55",
+        "count" : "31"
+      }, {
+        "item" : "0.70",
+        "count" : "31"
+      }, {
+        "item" : "0.57",
+        "count" : "30"
+      }, {
+        "item" : "0.71",
+        "count" : "29"
+      }, {
+        "item" : "0.79",
+        "count" : "29"
+      }, {
+        "item" : "0.03",
+        "count" : "29"
+      }, {
+        "item" : "0.59",
+        "count" : "28"
+      }, {
+        "item" : "0.73",
+        "count" : "28"
+      }, {
+        "item" : "0.74",
+        "count" : "28"
+      }, {
+        "item" : "0.65",
+        "count" : "27"
+      }, {
+        "item" : "0.25",
+        "count" : "26"
+      } ],
+      "smallest" : "0.02",
+      "count" : "1776",
+      "cardinality" : "145"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "1",
+      "align" : "center"
+    }
+  }, {
+    "id" : 577924597,
+    "name" : "Metro-North: Total Estimated Ridership",
+    "dataTypeName" : "number",
+    "description" : "The daily total estimated Metro-North ridership. Blank value indicates that the ridership data was not or is not currently available or applicable.",
+    "fieldName" : "metro_north_total_estimated_ridership",
+    "position" : 8,
+    "renderTypeName" : "number",
+    "tableColumnId" : 141385899,
+    "cachedContents" : {
+      "non_null" : "1776",
+      "largest" : "249585",
+      "null" : "0",
+      "top" : [ {
+        "item" : "131127",
+        "count" : "2"
+      }, {
+        "item" : "204586",
+        "count" : "2"
+      }, {
+        "item" : "216450",
+        "count" : "2"
+      }, {
+        "item" : "91861",
+        "count" : "2"
+      }, {
+        "item" : "20269",
+        "count" : "2"
+      }, {
+        "item" : "183484",
+        "count" : "2"
+      }, {
+        "item" : "215601",
+        "count" : "2"
+      }, {
+        "item" : "220030",
+        "count" : "2"
+      }, {
+        "item" : "9492",
+        "count" : "2"
+      }, {
+        "item" : "182247",
+        "count" : "1"
+      }, {
+        "item" : "137235",
+        "count" : "1"
+      }, {
+        "item" : "74913",
+        "count" : "1"
+      }, {
+        "item" : "20140",
+        "count" : "1"
+      }, {
+        "item" : "182790",
+        "count" : "1"
+      }, {
+        "item" : "193065",
+        "count" : "1"
+      }, {
+        "item" : "8100",
+        "count" : "1"
+      }, {
+        "item" : "210361",
+        "count" : "1"
+      }, {
+        "item" : "116182",
+        "count" : "1"
+      }, {
+        "item" : "137528",
+        "count" : "1"
+      }, {
+        "item" : "24081",
+        "count" : "1"
+      } ],
+      "smallest" : "3281",
+      "count" : "1776",
+      "cardinality" : "1767"
+    },
+    "format" : {
+      "align" : "right"
+    }
+  }, {
+    "id" : 577924598,
+    "name" : "Metro-North: % of Comparable Pre-Pandemic Day",
+    "dataTypeName" : "number",
+    "description" : "The daily ridership estimate as a percentage of Metro-North ridership on an equivalent day prior to the COVID-19 pandemic.",
+    "fieldName" : "metro_north_of_comparable_pre_pandemic_day",
+    "position" : 9,
+    "renderTypeName" : "number",
+    "tableColumnId" : 141385898,
+    "cachedContents" : {
+      "non_null" : "1776",
+      "largest" : "2.11",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.15",
+        "count" : "55"
+      }, {
+        "item" : "0.75",
+        "count" : "52"
+      }, {
+        "item" : "0.14",
+        "count" : "50"
+      }, {
+        "item" : "0.72",
+        "count" : "44"
+      }, {
+        "item" : "0.74",
+        "count" : "44"
+      }, {
+        "item" : "0.70",
+        "count" : "43"
+      }, {
+        "item" : "0.68",
+        "count" : "41"
+      }, {
+        "item" : "0.77",
+        "count" : "40"
+      }, {
+        "item" : "0.76",
+        "count" : "39"
+      }, {
+        "item" : "0.13",
+        "count" : "38"
+      }, {
+        "item" : "0.63",
+        "count" : "36"
+      }, {
+        "item" : "0.64",
+        "count" : "35"
+      }, {
+        "item" : "0.16",
+        "count" : "32"
+      }, {
+        "item" : "0.71",
+        "count" : "32"
+      }, {
+        "item" : "0.69",
+        "count" : "32"
+      }, {
+        "item" : "0.57",
+        "count" : "30"
+      }, {
+        "item" : "0.62",
+        "count" : "30"
+      }, {
+        "item" : "0.65",
+        "count" : "28"
+      }, {
+        "item" : "0.73",
+        "count" : "27"
+      }, {
+        "item" : "0.53",
+        "count" : "27"
+      } ],
+      "smallest" : "0.03",
+      "count" : "1776",
+      "cardinality" : "117"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "1",
+      "align" : "center"
+    }
+  }, {
+    "id" : 577924599,
+    "name" : "Access-A-Ride: Total Scheduled Trips",
+    "dataTypeName" : "number",
+    "description" : "The daily total scheduled Access-A-Ride trips. Blank value indicates that the ridership data was not or is not currently available or applicable.",
+    "fieldName" : "access_a_ride_total_scheduled_trips",
+    "position" : 10,
+    "renderTypeName" : "number",
+    "tableColumnId" : 141385897,
+    "cachedContents" : {
+      "non_null" : "1776",
+      "largest" : "41858",
+      "null" : "0",
+      "top" : [ {
+        "item" : "25286",
+        "count" : "2"
+      }, {
+        "item" : "13868",
+        "count" : "2"
+      }, {
+        "item" : "21444",
+        "count" : "2"
+      }, {
+        "item" : "14617",
+        "count" : "2"
+      }, {
+        "item" : "20359",
+        "count" : "2"
+      }, {
+        "item" : "20812",
+        "count" : "2"
+      }, {
+        "item" : "7794",
+        "count" : "2"
+      }, {
+        "item" : "21233",
+        "count" : "2"
+      }, {
+        "item" : "25372",
+        "count" : "2"
+      }, {
+        "item" : "24071",
+        "count" : "2"
+      }, {
+        "item" : "28094",
+        "count" : "2"
+      }, {
+        "item" : "32517",
+        "count" : "2"
+      }, {
+        "item" : "21727",
+        "count" : "2"
+      }, {
+        "item" : "28364",
+        "count" : "2"
+      }, {
+        "item" : "21724",
+        "count" : "2"
+      }, {
+        "item" : "30083",
+        "count" : "2"
+      }, {
+        "item" : "14776",
+        "count" : "2"
+      }, {
+        "item" : "34997",
+        "count" : "2"
+      }, {
+        "item" : "22640",
+        "count" : "2"
+      }, {
+        "item" : "23611",
+        "count" : "2"
+      } ],
+      "smallest" : "2506",
+      "count" : "1776",
+      "cardinality" : "1725"
+    },
+    "format" : {
+      "align" : "right"
+    }
+  }, {
+    "id" : 577924600,
+    "name" : "Access-A-Ride: % of Comparable Pre-Pandemic Day",
+    "dataTypeName" : "number",
+    "description" : "The daily total scheduled trips as a percentage of total scheduled trips on an equivalent day prior to the COVID-19 pandemic. Blank value indicates that the ridership data was not or is not currently available or applicable.",
+    "fieldName" : "access_a_ride_of_comparable_pre_pandemic_day",
+    "position" : 11,
+    "renderTypeName" : "number",
+    "tableColumnId" : 141385904,
+    "cachedContents" : {
+      "non_null" : "1776",
+      "largest" : "1.77",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.78",
+        "count" : "48"
+      }, {
+        "item" : "0.81",
+        "count" : "44"
+      }, {
+        "item" : "0.77",
+        "count" : "43"
+      }, {
+        "item" : "0.71",
+        "count" : "40"
+      }, {
+        "item" : "0.73",
+        "count" : "40"
+      }, {
+        "item" : "0.80",
+        "count" : "39"
+      }, {
+        "item" : "0.83",
+        "count" : "35"
+      }, {
+        "item" : "0.74",
+        "count" : "34"
+      }, {
+        "item" : "0.76",
+        "count" : "34"
+      }, {
+        "item" : "0.70",
+        "count" : "33"
+      }, {
+        "item" : "0.69",
+        "count" : "31"
+      }, {
+        "item" : "0.75",
+        "count" : "30"
+      }, {
+        "item" : "0.79",
+        "count" : "28"
+      }, {
+        "item" : "0.88",
+        "count" : "26"
+      }, {
+        "item" : "1.05",
+        "count" : "26"
+      }, {
+        "item" : "0.96",
+        "count" : "26"
+      }, {
+        "item" : "0.82",
+        "count" : "26"
+      }, {
+        "item" : "0.97",
+        "count" : "25"
+      }, {
+        "item" : "1.01",
+        "count" : "25"
+      }, {
+        "item" : "0.91",
+        "count" : "25"
+      } ],
+      "smallest" : "0.13",
+      "count" : "1776",
+      "cardinality" : "132"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "1",
+      "align" : "center"
+    }
+  }, {
+    "id" : 577924601,
+    "name" : "Bridges and Tunnels: Total Traffic",
+    "dataTypeName" : "number",
+    "description" : "The daily total Bridges and Tunnels traffic. Blank value indicates that the ridership data was not or is not currently available or applicable.",
+    "fieldName" : "bridges_and_tunnels_total_traffic",
+    "position" : 12,
+    "renderTypeName" : "number",
+    "tableColumnId" : 141385903,
+    "cachedContents" : {
+      "non_null" : "1776",
+      "largest" : "1043802",
+      "null" : "0",
+      "top" : [ {
+        "item" : "962670",
+        "count" : "2"
+      }, {
+        "item" : "916246",
+        "count" : "2"
+      }, {
+        "item" : "961969",
+        "count" : "2"
+      }, {
+        "item" : "983846",
+        "count" : "1"
+      }, {
+        "item" : "736609",
+        "count" : "1"
+      }, {
+        "item" : "961805",
+        "count" : "1"
+      }, {
+        "item" : "882525",
+        "count" : "1"
+      }, {
+        "item" : "680462",
+        "count" : "1"
+      }, {
+        "item" : "812850",
+        "count" : "1"
+      }, {
+        "item" : "936446",
+        "count" : "1"
+      }, {
+        "item" : "819018",
+        "count" : "1"
+      }, {
+        "item" : "939926",
+        "count" : "1"
+      }, {
+        "item" : "843069",
+        "count" : "1"
+      }, {
+        "item" : "915266",
+        "count" : "1"
+      }, {
+        "item" : "601860",
+        "count" : "1"
+      }, {
+        "item" : "928295",
+        "count" : "1"
+      }, {
+        "item" : "941815",
+        "count" : "1"
+      }, {
+        "item" : "939358",
+        "count" : "1"
+      }, {
+        "item" : "830887",
+        "count" : "1"
+      }, {
+        "item" : "962249",
+        "count" : "1"
+      } ],
+      "smallest" : "156759",
+      "count" : "1776",
+      "cardinality" : "1773"
+    },
+    "format" : {
+      "align" : "right"
+    }
+  }, {
+    "id" : 577924602,
+    "name" : "Bridges and Tunnels: % of Comparable Pre-Pandemic Day",
+    "dataTypeName" : "number",
+    "description" : "The daily total traffic as a percentage of total traffic on an equivalent day prior to the COVID-19 pandemic. Blank value indicates that the ridership data was not or is not currently available or applicable.",
+    "fieldName" : "bridges_and_tunnels_of_comparable_pre_pandemic_day",
+    "position" : 13,
+    "renderTypeName" : "number",
+    "tableColumnId" : 141385902,
+    "cachedContents" : {
+      "non_null" : "1776",
+      "largest" : "1.20",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.98",
+        "count" : "116"
+      }, {
+        "item" : "1.02",
+        "count" : "109"
+      }, {
+        "item" : "0.96",
+        "count" : "97"
+      }, {
+        "item" : "0.99",
+        "count" : "96"
+      }, {
+        "item" : "1.00",
+        "count" : "93"
+      }, {
+        "item" : "0.97",
+        "count" : "89"
+      }, {
+        "item" : "1.01",
+        "count" : "89"
+      }, {
+        "item" : "1.03",
+        "count" : "81"
+      }, {
+        "item" : "1.04",
+        "count" : "75"
+      }, {
+        "item" : "0.95",
+        "count" : "69"
+      }, {
+        "item" : "1.05",
+        "count" : "67"
+      }, {
+        "item" : "1.06",
+        "count" : "63"
+      }, {
+        "item" : "0.94",
+        "count" : "56"
+      }, {
+        "item" : "1.07",
+        "count" : "45"
+      }, {
+        "item" : "0.93",
+        "count" : "44"
+      }, {
+        "item" : "0.84",
+        "count" : "40"
+      }, {
+        "item" : "0.91",
+        "count" : "40"
+      }, {
+        "item" : "0.87",
+        "count" : "39"
+      }, {
+        "item" : "0.85",
+        "count" : "36"
+      }, {
+        "item" : "0.92",
+        "count" : "30"
+      } ],
+      "smallest" : "0.18",
+      "count" : "1776",
+      "cardinality" : "91"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "1",
+      "align" : "center"
+    }
+  }, {
+    "id" : 577924603,
+    "name" : "Staten Island Railway: Total Estimated Ridership",
+    "dataTypeName" : "number",
+    "description" : "The daily total estimated SIR ridership.",
+    "fieldName" : "staten_island_railway_total_estimated_ridership",
+    "position" : 14,
+    "renderTypeName" : "number",
+    "tableColumnId" : 145916778,
+    "cachedContents" : {
+      "non_null" : "1776",
+      "largest" : "17453",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "32"
+      }, {
+        "item" : "3",
+        "count" : "4"
+      }, {
+        "item" : "5",
+        "count" : "3"
+      }, {
+        "item" : "1449",
+        "count" : "3"
+      }, {
+        "item" : "6593",
+        "count" : "3"
+      }, {
+        "item" : "7414",
+        "count" : "3"
+      }, {
+        "item" : "956",
+        "count" : "3"
+      }, {
+        "item" : "2214",
+        "count" : "3"
+      }, {
+        "item" : "2700",
+        "count" : "3"
+      }, {
+        "item" : "6167",
+        "count" : "3"
+      }, {
+        "item" : "7655",
+        "count" : "3"
+      }, {
+        "item" : "7292",
+        "count" : "3"
+      }, {
+        "item" : "5132",
+        "count" : "3"
+      }, {
+        "item" : "3270",
+        "count" : "3"
+      }, {
+        "item" : "2571",
+        "count" : "3"
+      }, {
+        "item" : "3546",
+        "count" : "3"
+      }, {
+        "item" : "4925",
+        "count" : "3"
+      }, {
+        "item" : "6463",
+        "count" : "3"
+      }, {
+        "item" : "7633",
+        "count" : "3"
+      }, {
+        "item" : "6792",
+        "count" : "3"
+      } ],
+      "smallest" : "0",
+      "count" : "1776",
+      "cardinality" : "1548"
+    },
+    "format" : {
+      "align" : "right"
+    }
+  }, {
+    "id" : 577924604,
+    "name" : "Staten Island Railway: % of Comparable Pre-Pandemic Day",
+    "dataTypeName" : "number",
+    "description" : "The daily ridership estimate as a percentage of SIR ridership on an equivalent day prior to the COVID-19 pandemic.",
+    "fieldName" : "staten_island_railway_of_comparable_pre_pandemic_day",
+    "position" : 15,
+    "renderTypeName" : "number",
+    "tableColumnId" : 145916777,
+    "cachedContents" : {
+      "non_null" : "1776",
+      "largest" : "1.82",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0.44",
+        "count" : "81"
+      }, {
+        "item" : "0.47",
+        "count" : "70"
+      }, {
+        "item" : "0.45",
+        "count" : "65"
+      }, {
+        "item" : "0.41",
+        "count" : "63"
+      }, {
+        "item" : "0.40",
+        "count" : "61"
+      }, {
+        "item" : "0.43",
+        "count" : "58"
+      }, {
+        "item" : "0.39",
+        "count" : "58"
+      }, {
+        "item" : "0.42",
+        "count" : "57"
+      }, {
+        "item" : "0.38",
+        "count" : "56"
+      }, {
+        "item" : "0.00",
+        "count" : "54"
+      }, {
+        "item" : "0.46",
+        "count" : "54"
+      }, {
+        "item" : "0.21",
+        "count" : "50"
+      }, {
+        "item" : "0.20",
+        "count" : "49"
+      }, {
+        "item" : "0.48",
+        "count" : "46"
+      }, {
+        "item" : "0.22",
+        "count" : "42"
+      }, {
+        "item" : "0.36",
+        "count" : "41"
+      }, {
+        "item" : "0.49",
+        "count" : "41"
+      }, {
+        "item" : "0.37",
+        "count" : "40"
+      }, {
+        "item" : "0.50",
+        "count" : "37"
+      }, {
+        "item" : "0.19",
+        "count" : "31"
+      } ],
+      "smallest" : "0.00",
+      "count" : "1776",
+      "cardinality" : "114"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "1",
+      "align" : "center"
+    }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "jsonQuery" : {
+      "order" : [ {
+        "columnFieldName" : "date",
+        "ascending" : true
+      } ]
+    },
+    "attachments" : [ {
+      "filename" : "MTA_DailyRidershipData_Overview.pdf",
+      "assetId" : "fc2ea67b-9c84-4be2-b6ff-6de689d84e9d",
+      "name" : "MTA_DailyRidershipData_Overview.pdf"
+    }, {
+      "filename" : "MTA_DailyRidershipData_DataDictionary.pdf",
+      "assetId" : "6dab79eb-e2de-42c5-9f9f-de29bb5c645b",
+      "name" : "MTA_DailyRidershipData_DataDictionary.pdf"
+    } ],
+    "custom_fields" : {
+      "Dataset Summary" : {
+        "Posting Frequency" : "Static - Not Updated",
+        "Organization" : "New York City Transit, MTA Bus Company, Long Island Rail Road, Metro-North Railroad, Access-A-Ride, MTA Bridges and Tunnels, Staten Island Railway",
+        "Contact Information" : "OpenData@mtahq.org",
+        "Time Period" : "March 2020 to January 2025",
+        "Coverage" : "New York Metropolitan Area",
+        "Granularity" : "Agency, day",
+        "Dataset Owner" : "Metropolitan Transportation Authority"
+      },
+      "Additional Resources" : {
+        "See Also " : "MTA Daily Ridership and Traffic: Beginning 2020: https://data.ny.gov/d/sayj-mze2",
+        "See Also" : "https://metrics.mta.info"
+      },
+      "Notes" : {
+        "Notes" : "Due to the processes followed to allow next-day ridership and traffic figures to be published, the figures in this dataset may differ from official ridership totals published elsewhere by MTA."
+      },
+      "Dataset Information" : {
+        "Agency" : "Metropolitan Transportation Authority"
+      }
+    },
+    "rowIdentifier" : 577924605,
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "xzik-pf59",
+    "displayName" : "NY Open Data",
+    "profileImageUrlLarge" : "/api/users/xzik-pf59/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/xzik-pf59/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/xzik-pf59/profile_images/TINY",
+    "screenName" : "NY Open Data",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : {
+    "orderBys" : [ {
+      "ascending" : true,
+      "expression" : {
+        "columnId" : 577924590,
+        "type" : "column"
+      }
+    } ]
+  },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "xzik-pf59",
+    "displayName" : "NY Open Data",
+    "profileImageUrlLarge" : "/api/users/xzik-pf59/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/xzik-pf59/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/xzik-pf59/profile_images/TINY",
+    "screenName" : "NY Open Data",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "new york city transit", "nyct", "mta bus", "mtabc", "metro-north railroad", "metro-north", "mnr", "long island rail road", "lirr", "staten island railway", "sir", "access-a-ride", "aar", "subway", "bus", "commuter rail", "paratransit", "mta bridges & tunnels", "b&t", "ridership", "traffic", "daily", "customers", "passengers" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

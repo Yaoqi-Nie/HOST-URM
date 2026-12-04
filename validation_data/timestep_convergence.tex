@@ -1,0 +1,21 @@
+\subsection*{Supplementary Table S3: Timestep refinement of the corrected transient solver}
+The assigned 59-node network and peak stresses $(S_f,S_h)=(0.82,0.62)$ are identical at all stepsizes. Inputs and physical coefficients were unchanged. Dispatch was absent or budgeted at $U_{\max}=1.6$. $\epsilon_x$ is the maximum absolute difference in mean functionality at common sample times relative to the $0.125$ h solution.
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Strategy & $\Delta t$ (h) & Loss & RDG & $T_{80}$ (h) & $\epsilon_x$ \\
+\midrule
+Uncontrolled & 0.500 & 0.239823 & 0.147546 & 16.500 & $2.12\times10^{-5}$ \\
+Uncontrolled & 0.250 & 0.239816 & 0.147543 & 16.500 & $9.84\times10^{-7}$ \\
+Uncontrolled & 0.125 & 0.239815 & 0.147542 & 16.250 & $--$ \\
+Degree-first & 0.500 & 0.208560 & 0.162933 & 14.000 & $2.12\times10^{-5}$ \\
+Degree-first & 0.250 & 0.208552 & 0.162931 & 14.000 & $9.84\times10^{-7}$ \\
+Degree-first & 0.125 & 0.208551 & 0.162930 & 13.875 & $--$ \\
+BCMR heuristic & 0.500 & 0.199613 & 0.135075 & 11.500 & $2.12\times10^{-5}$ \\
+BCMR heuristic & 0.250 & 0.199605 & 0.135072 & 11.500 & $9.84\times10^{-7}$ \\
+BCMR heuristic & 0.125 & 0.199604 & 0.135071 & 11.500 & $--$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+For $0.25$ versus $0.125$ h, the maximum mean-functionality difference is below $9.85\times10^{-7}$ and the maximum district-level difference is below $3.32\times10^{-5}$ across these three strategies; absolute loss differences are at most $1.63\times10^{-6}$. The original frozen-forcing/frozen-control implementation had mean-functionality differences of $0.00438$--$0.00551$ at the same refinement. All tested dispatch vectors were non-negative and respected their total budgets. Accessibility and overload targets were violated during the full event. These checks establish numerical agreement for the tested transient scenarios, not empirical validity or safety-set invariance. The independent early-warning experiment retains Euler steps of $0.25$ h; full constant-stress equilibria use Euler steps of $0.35$ h, and the reduced steady model uses RK4 steps of $0.25$ h. These separate algorithms were rerun but their timestep convergence is not established by this table.

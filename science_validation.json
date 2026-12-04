@@ -1,0 +1,809 @@
+{
+  "scenario": {
+    "N": 59,
+    "T_h": 96,
+    "flood_peak": 0.82,
+    "heat_peak": 0.62,
+    "dt_h": [
+      0.5,
+      0.25,
+      0.125
+    ]
+  },
+  "legacy": {
+    "Uncontrolled": {
+      "0.5": {
+        "resilience_loss": 0.23954153882908538,
+        "RDG": 0.14696523110476334,
+        "T80": 16.5,
+        "m_q1_min": 0.41688640098453744,
+        "max_ov_ratio": 1.6602091835325794,
+        "final_x": 0.922805998602775,
+        "q1_lag_of_mean": 20.5,
+        "q5_lag_of_mean": 12.5,
+        "full_event_q1_min": 0.026388765285647684,
+        "full_event_vulnerable_district_min_access": 4.1457552882130994e-05,
+        "full_event_max_diagnostic_load": 2.112480473959199,
+        "full_event_max_rhs_load": 3.074278252698606,
+        "share_sample_times_any_vulnerable_access_violation": 0.34196891191709844,
+        "share_sample_times_any_load_violation": 0.2849740932642487,
+        "dispatch_min": 0,
+        "dispatch_sum_max": 0,
+        "state_min": 0.0032885879857745166,
+        "state_max": 0.995630989243793,
+        "finite": true
+      },
+      "0.25": {
+        "resilience_loss": 0.23970489080417723,
+        "RDG": 0.14725152480504655,
+        "T80": 16.25,
+        "m_q1_min": 0.430260696682921,
+        "max_ov_ratio": 1.6611047409847743,
+        "final_x": 0.9228775720381575,
+        "q1_lag_of_mean": 20,
+        "q5_lag_of_mean": 12.25,
+        "full_event_q1_min": 0.026382617937988833,
+        "full_event_vulnerable_district_min_access": 4.1438431616059305e-05,
+        "full_event_max_diagnostic_load": 2.1131865014111595,
+        "full_event_max_rhs_load": 3.075264382558214,
+        "share_sample_times_any_vulnerable_access_violation": 0.34285714285714286,
+        "share_sample_times_any_load_violation": 0.2909090909090909,
+        "dispatch_min": 0,
+        "dispatch_sum_max": 0,
+        "state_min": 0.0032876391107355815,
+        "state_max": 0.9956210116860386,
+        "finite": true
+      },
+      "0.125": {
+        "resilience_loss": 0.2397662071098352,
+        "RDG": 0.14739610906447242,
+        "T80": 16.375,
+        "m_q1_min": 0.4370788959233396,
+        "max_ov_ratio": 1.6599679061656194,
+        "final_x": 0.9229111591338699,
+        "q1_lag_of_mean": 20.125,
+        "q5_lag_of_mean": 12.125,
+        "full_event_q1_min": 0.02637917060462089,
+        "full_event_vulnerable_district_min_access": 4.143727588547947e-05,
+        "full_event_max_diagnostic_load": 2.1132800908960605,
+        "full_event_max_rhs_load": 3.075285754763585,
+        "share_sample_times_any_vulnerable_access_violation": 0.3420026007802341,
+        "share_sample_times_any_load_violation": 0.28998699609882966,
+        "dispatch_min": 0,
+        "dispatch_sum_max": 0,
+        "state_min": 0.003286071987607332,
+        "state_max": 0.9956145652217907,
+        "finite": true
+      },
+      "grid_comparison": {
+        "0.5_vs_0.125": {
+          "max_abs_x_mean": 0.013637036022964621,
+          "max_abs_x_district": 0.03980447938319759,
+          "loss_abs_difference": 0.00022466828074982348,
+          "RDG_abs_difference": 0.00043087795970908616
+        },
+        "0.25_vs_0.125": {
+          "max_abs_x_mean": 0.004504798016771838,
+          "max_abs_x_district": 0.013482100079050652,
+          "loss_abs_difference": 6.131630565797686e-05,
+          "RDG_abs_difference": 0.00014458425942587283
+        },
+        "criterion": "max mean-functionality difference and absolute loss difference below 1e-3; chosen numerical screening tolerance, not physical validation",
+        "dt_0.25_within_screening_tolerance": false
+      }
+    },
+    "Degree-Centrality Grey": {
+      "0.5": {
+        "resilience_loss": 0.20830938056025974,
+        "RDG": 0.16228801900725043,
+        "T80": 14,
+        "m_q1_min": 0.61757622269607,
+        "max_ov_ratio": 1.6290058961583078,
+        "final_x": 0.9242165876675447,
+        "q1_lag_of_mean": 18,
+        "q5_lag_of_mean": 13.5,
+        "full_event_q1_min": 0.05722167895846025,
+        "full_event_vulnerable_district_min_access": 0.00014464363304253708,
+        "full_event_max_diagnostic_load": 2.036980768872045,
+        "full_event_max_rhs_load": 2.709726283508788,
+        "share_sample_times_any_vulnerable_access_violation": 0.29533678756476683,
+        "share_sample_times_any_load_violation": 0.24352331606217617,
+        "dispatch_min": 0,
+        "dispatch_sum_max": 1.6,
+        "state_min": 0.00903047233793812,
+        "state_max": 0.995630989243793,
+        "finite": true
+      },
+      "0.25": {
+        "resilience_loss": 0.20844755872066864,
+        "RDG": 0.1626195165154103,
+        "T80": 14,
+        "m_q1_min": 0.6252315073789146,
+        "max_ov_ratio": 1.6246454388205476,
+        "final_x": 0.9242869383088615,
+        "q1_lag_of_mean": 18,
+        "q5_lag_of_mean": 13.5,
+        "full_event_q1_min": 0.05722176793455455,
+        "full_event_vulnerable_district_min_access": 0.00014445323620853616,
+        "full_event_max_diagnostic_load": 2.0371650880699153,
+        "full_event_max_rhs_load": 2.7099429515174345,
+        "share_sample_times_any_vulnerable_access_violation": 0.2987012987012987,
+        "share_sample_times_any_load_violation": 0.24935064935064935,
+        "dispatch_min": 0,
+        "dispatch_sum_max": 1.6,
+        "state_min": 0.009032051588830723,
+        "state_max": 0.9956210116860386,
+        "finite": true
+      },
+      "0.125": {
+        "resilience_loss": 0.2085032232607765,
+        "RDG": 0.16277701974197756,
+        "T80": 14,
+        "m_q1_min": 0.6289298591567009,
+        "max_ov_ratio": 1.6231282815683634,
+        "final_x": 0.9243198973893265,
+        "q1_lag_of_mean": 17.875,
+        "q5_lag_of_mean": 13.375,
+        "full_event_q1_min": 0.05722921766073275,
+        "full_event_vulnerable_district_min_access": 0.00014442853295546315,
+        "full_event_max_diagnostic_load": 2.0373143692629716,
+        "full_event_max_rhs_load": 2.7101786008150643,
+        "share_sample_times_any_vulnerable_access_violation": 0.29908972691807545,
+        "share_sample_times_any_load_violation": 0.2483745123537061,
+        "dispatch_min": 0,
+        "dispatch_sum_max": 1.6,
+        "state_min": 0.009031961013940036,
+        "state_max": 0.9956145652217907,
+        "finite": true
+      },
+      "grid_comparison": {
+        "0.5_vs_0.125": {
+          "max_abs_x_mean": 0.013132860426601223,
+          "max_abs_x_district": 0.038485158437615574,
+          "loss_abs_difference": 0.00019384270051675534,
+          "RDG_abs_difference": 0.0004890007347271297
+        },
+        "0.25_vs_0.125": {
+          "max_abs_x_mean": 0.004379759616838452,
+          "max_abs_x_district": 0.012964463880120125,
+          "loss_abs_difference": 5.566454010785815e-05,
+          "RDG_abs_difference": 0.00015750322656726823
+        },
+        "criterion": "max mean-functionality difference and absolute loss difference below 1e-3; chosen numerical screening tolerance, not physical validation",
+        "dt_0.25_within_screening_tolerance": false
+      }
+    },
+    "BCMR": {
+      "0.5": {
+        "resilience_loss": 0.19939144754507543,
+        "RDG": 0.13471897019861712,
+        "T80": 12,
+        "m_q1_min": 0.6929512852759526,
+        "max_ov_ratio": 1.3512997304708,
+        "final_x": 0.9248002066241797,
+        "q1_lag_of_mean": 16,
+        "q5_lag_of_mean": 12.5,
+        "full_event_q1_min": 0.04824385082426155,
+        "full_event_vulnerable_district_min_access": 0.000396993221790624,
+        "full_event_max_diagnostic_load": 2.056140557434288,
+        "full_event_max_rhs_load": 2.0650066328122794,
+        "share_sample_times_any_vulnerable_access_violation": 0.2694300518134715,
+        "share_sample_times_any_load_violation": 0.21761658031088082,
+        "dispatch_min": 0,
+        "dispatch_sum_max": 1.6000000000000008,
+        "state_min": 0.009074098918178196,
+        "state_max": 0.995630989243793,
+        "finite": true
+      },
+      "0.25": {
+        "resilience_loss": 0.1995160377639925,
+        "RDG": 0.13489785073929328,
+        "T80": 11.75,
+        "m_q1_min": 0.6984928787129144,
+        "max_ov_ratio": 1.3466527237285555,
+        "final_x": 0.9248700304212802,
+        "q1_lag_of_mean": 15.5,
+        "q5_lag_of_mean": 12.5,
+        "full_event_q1_min": 0.04813716157664727,
+        "full_event_vulnerable_district_min_access": 0.00039624170816173745,
+        "full_event_max_diagnostic_load": 2.052007929516307,
+        "full_event_max_rhs_load": 2.0601223926147587,
+        "share_sample_times_any_vulnerable_access_violation": 0.2753246753246753,
+        "share_sample_times_any_load_violation": 0.22077922077922077,
+        "dispatch_min": 0,
+        "dispatch_sum_max": 1.6000000000000008,
+        "state_min": 0.009075433107051258,
+        "state_max": 0.9956210116860386,
+        "finite": true
+      },
+      "0.125": {
+        "resilience_loss": 0.19956419836407233,
+        "RDG": 0.13498515584291004,
+        "T80": 11.625,
+        "m_q1_min": 0.7011393243161553,
+        "max_ov_ratio": 1.3422684501786037,
+        "final_x": 0.9249027172426373,
+        "q1_lag_of_mean": 15.375,
+        "q5_lag_of_mean": 12.5,
+        "full_event_q1_min": 0.04810281972214809,
+        "full_event_vulnerable_district_min_access": 0.00039603455406480643,
+        "full_event_max_diagnostic_load": 2.049905319922514,
+        "full_event_max_rhs_load": 2.0574131319684095,
+        "share_sample_times_any_vulnerable_access_violation": 0.27308192457737324,
+        "share_sample_times_any_load_violation": 0.22106631989596878,
+        "dispatch_min": 0,
+        "dispatch_sum_max": 1.6000000000000008,
+        "state_min": 0.009075309695949893,
+        "state_max": 0.9956145652217907,
+        "finite": true
+      },
+      "grid_comparison": {
+        "0.5_vs_0.125": {
+          "max_abs_x_mean": 0.01653464635155688,
+          "max_abs_x_district": 0.03863950734493127,
+          "loss_abs_difference": 0.00017275081899689737,
+          "RDG_abs_difference": 0.0002661856442929267
+        },
+        "0.25_vs_0.125": {
+          "max_abs_x_mean": 0.0055068479016930905,
+          "max_abs_x_district": 0.013100464575191428,
+          "loss_abs_difference": 4.816060007983847e-05,
+          "RDG_abs_difference": 8.73051036167638e-05
+        },
+        "criterion": "max mean-functionality difference and absolute loss difference below 1e-3; chosen numerical screening tolerance, not physical validation",
+        "dt_0.25_within_screening_tolerance": false
+      }
+    }
+  },
+  "archive_reproduction": {
+    "Uncontrolled": {
+      "summary_differences": {
+        "resilience_loss": 0,
+        "RDG": 0,
+        "T80": 0,
+        "m_q1_min": 0,
+        "max_ov_ratio": 0,
+        "final_x": 0
+      },
+      "CSV_max_abs_differences": {
+        "x_mean": 1.1102230246251565e-16,
+        "m_mean": 2.220446049250313e-16,
+        "m_Q1": 2.220446049250313e-16
+      },
+      "matches_to_1e-10": true
+    },
+    "Degree-Centrality Grey": {
+      "summary_differences": {
+        "resilience_loss": 0,
+        "RDG": 0,
+        "T80": 0,
+        "m_q1_min": -1.1102230246251565e-16,
+        "max_ov_ratio": 0,
+        "final_x": 0
+      },
+      "CSV_max_abs_differences": {
+        "x_mean": 1.1102230246251565e-16,
+        "m_mean": 1.1102230246251565e-16,
+        "m_Q1": 2.220446049250313e-16
+      },
+      "matches_to_1e-10": true
+    },
+    "BCMR": {
+      "summary_differences": {
+        "resilience_loss": 0,
+        "RDG": 0,
+        "T80": 0,
+        "m_q1_min": 0,
+        "max_ov_ratio": 0,
+        "final_x": 0
+      },
+      "CSV_max_abs_differences": {
+        "x_mean": 2.220446049250313e-16,
+        "m_mean": 2.220446049250313e-16,
+        "m_Q1": 3.3306690738754696e-16
+      },
+      "matches_to_1e-10": true
+    }
+  },
+  "corrected": {
+    "Uncontrolled": {
+      "0.5": {
+        "resilience_loss": 0.23982329357422583,
+        "RDG": 0.14754636932127996,
+        "T80": 16.5,
+        "m_q1_min": 0.44394802015355855,
+        "max_ov_ratio": 1.6605226079505542,
+        "final_x": 0.9229433922201788,
+        "q1_lag_of_mean": 20,
+        "q5_lag_of_mean": 12,
+        "full_event_q1_min": 0.026408260770736974,
+        "full_event_vulnerable_district_min_access": 4.147078243276693e-05,
+        "full_event_max_diagnostic_load": 2.11310054702783,
+        "full_event_max_rhs_load": 3.0750037087242696,
+        "share_sample_times_any_vulnerable_access_violation": 0.34196891191709844,
+        "share_sample_times_any_load_violation": 0.29015544041450775,
+        "dispatch_min": 0,
+        "dispatch_sum_max": 0,
+        "state_min": 0.0032925757420261452,
+        "state_max": 0.9956066225375444,
+        "finite": true
+      },
+      "0.25": {
+        "resilience_loss": 0.23981605381879936,
+        "RDG": 0.14754285260109246,
+        "T80": 16.5,
+        "m_q1_min": 0.4439611977503352,
+        "max_ov_ratio": 1.6601779428339265,
+        "final_x": 0.9229433982454017,
+        "q1_lag_of_mean": 20.25,
+        "q5_lag_of_mean": 12,
+        "full_event_q1_min": 0.02638357781265725,
+        "full_event_vulnerable_district_min_access": 4.1449061395767094e-05,
+        "full_event_max_diagnostic_load": 2.1131052490034268,
+        "full_event_max_rhs_load": 3.0750104798911684,
+        "share_sample_times_any_vulnerable_access_violation": 0.34285714285714286,
+        "share_sample_times_any_load_violation": 0.2883116883116883,
+        "dispatch_min": 0,
+        "dispatch_sum_max": 0,
+        "state_min": 0.0032859427687528192,
+        "state_max": 0.9956070156462169,
+        "finite": true
+      },
+      "0.125": {
+        "resilience_loss": 0.23981452867939645,
+        "RDG": 0.1475418818028933,
+        "T80": 16.25,
+        "m_q1_min": 0.44396186452196423,
+        "max_ov_ratio": 1.6607622820066055,
+        "final_x": 0.9229433985733959,
+        "q1_lag_of_mean": 20.125,
+        "q5_lag_of_mean": 12,
+        "full_event_q1_min": 0.0263835659057592,
+        "full_event_vulnerable_district_min_access": 4.143981677585267e-05,
+        "full_event_max_diagnostic_load": 2.1132924056359306,
+        "full_event_max_rhs_load": 3.075421524677298,
+        "share_sample_times_any_vulnerable_access_violation": 0.3433029908972692,
+        "share_sample_times_any_load_violation": 0.28998699609882966,
+        "dispatch_min": 0,
+        "dispatch_sum_max": 0,
+        "state_min": 0.003285937655419646,
+        "state_max": 0.9956070352581672,
+        "finite": true
+      },
+      "grid_comparison": {
+        "0.5_vs_0.125": {
+          "max_abs_x_mean": 2.115876061015154e-05,
+          "max_abs_x_district": 7.230421892012728e-05,
+          "loss_abs_difference": 8.764894829371705e-06,
+          "RDG_abs_difference": 4.487518386664391e-06
+        },
+        "0.25_vs_0.125": {
+          "max_abs_x_mean": 9.844550922233353e-07,
+          "max_abs_x_district": 1.5276794356124113e-05,
+          "loss_abs_difference": 1.5251394029081045e-06,
+          "RDG_abs_difference": 9.707981991624592e-07
+        },
+        "criterion": "max mean-functionality difference and absolute loss difference below 1e-3; chosen numerical screening tolerance, not physical validation",
+        "dt_0.25_within_screening_tolerance": true
+      }
+    },
+    "Degree-Centrality Grey": {
+      "0.5": {
+        "resilience_loss": 0.20855957236631725,
+        "RDG": 0.16293323136189097,
+        "T80": 14,
+        "m_q1_min": 0.6324844560283666,
+        "max_ov_ratio": 1.6233597543793639,
+        "final_x": 0.9243514998804607,
+        "q1_lag_of_mean": 18,
+        "q5_lag_of_mean": 13.5,
+        "full_event_q1_min": 0.05725314341248904,
+        "full_event_vulnerable_district_min_access": 0.00014445595917222237,
+        "full_event_max_diagnostic_load": 2.036938746876525,
+        "full_event_max_rhs_load": 2.70946432334758,
+        "share_sample_times_any_vulnerable_access_violation": 0.29533678756476683,
+        "share_sample_times_any_load_violation": 0.24870466321243523,
+        "dispatch_min": 0,
+        "dispatch_sum_max": 1.6,
+        "state_min": 0.009034669385766218,
+        "state_max": 0.9956066225375444,
+        "finite": true
+      },
+      "0.25": {
+        "resilience_loss": 0.20855213211803983,
+        "RDG": 0.16293058499837376,
+        "T80": 14,
+        "m_q1_min": 0.6325173673460164,
+        "max_ov_ratio": 1.622608736841419,
+        "final_x": 0.9243515060914314,
+        "q1_lag_of_mean": 17.75,
+        "q5_lag_of_mean": 13.5,
+        "full_event_q1_min": 0.05724476504701826,
+        "full_event_vulnerable_district_min_access": 0.0001444517709350311,
+        "full_event_max_diagnostic_load": 2.037362971201358,
+        "full_event_max_rhs_load": 2.7102463792466263,
+        "share_sample_times_any_vulnerable_access_violation": 0.2987012987012987,
+        "share_sample_times_any_load_violation": 0.24675324675324675,
+        "dispatch_min": 0,
+        "dispatch_sum_max": 1.6,
+        "state_min": 0.00903204607317906,
+        "state_max": 0.9956070156462169,
+        "finite": true
+      },
+      "0.125": {
+        "resilience_loss": 0.20855050627605223,
+        "RDG": 0.16292995782905373,
+        "T80": 13.875,
+        "m_q1_min": 0.6325190457111907,
+        "max_ov_ratio": 1.622069176914961,
+        "final_x": 0.9243515064284765,
+        "q1_lag_of_mean": 17.875,
+        "q5_lag_of_mean": 13.5,
+        "full_event_q1_min": 0.05722937394179075,
+        "full_event_vulnerable_district_min_access": 0.00014445169102389054,
+        "full_event_max_diagnostic_load": 2.0373632890721693,
+        "full_event_max_rhs_load": 2.710244519222523,
+        "share_sample_times_any_vulnerable_access_violation": 0.29908972691807545,
+        "share_sample_times_any_load_violation": 0.2483745123537061,
+        "dispatch_min": 0,
+        "dispatch_sum_max": 1.6,
+        "state_min": 0.009032036899604735,
+        "state_max": 0.9956070352581672,
+        "finite": true
+      },
+      "grid_comparison": {
+        "0.5_vs_0.125": {
+          "max_abs_x_mean": 2.115876061015154e-05,
+          "max_abs_x_district": 7.230421892012728e-05,
+          "loss_abs_difference": 9.0660902650197e-06,
+          "RDG_abs_difference": 3.2735328372446304e-06
+        },
+        "0.25_vs_0.125": {
+          "max_abs_x_mean": 9.844550922233353e-07,
+          "max_abs_x_district": 2.3510033510712458e-05,
+          "loss_abs_difference": 1.6258419875958552e-06,
+          "RDG_abs_difference": 6.271693200332606e-07
+        },
+        "criterion": "max mean-functionality difference and absolute loss difference below 1e-3; chosen numerical screening tolerance, not physical validation",
+        "dt_0.25_within_screening_tolerance": true
+      }
+    },
+    "BCMR": {
+      "0.5": {
+        "resilience_loss": 0.19961284591763162,
+        "RDG": 0.1350750991309262,
+        "T80": 11.5,
+        "m_q1_min": 0.7036693369284787,
+        "max_ov_ratio": 1.3414497629385804,
+        "final_x": 0.9249340437600528,
+        "q1_lag_of_mean": 15.5,
+        "q5_lag_of_mean": 13,
+        "full_event_q1_min": 0.0480806621287779,
+        "full_event_vulnerable_district_min_access": 0.0003960029095453396,
+        "full_event_max_diagnostic_load": 2.047781025263077,
+        "full_event_max_rhs_load": 2.054364828258905,
+        "share_sample_times_any_vulnerable_access_violation": 0.27461139896373055,
+        "share_sample_times_any_load_violation": 0.21761658031088082,
+        "dispatch_min": 0,
+        "dispatch_sum_max": 1.6000000000000008,
+        "state_min": 0.009077797367548318,
+        "state_max": 0.9956066225375444,
+        "finite": true
+      },
+      "0.25": {
+        "resilience_loss": 0.19960513690398018,
+        "RDG": 0.135072146345673,
+        "T80": 11.5,
+        "m_q1_min": 0.7037057690645936,
+        "max_ov_ratio": 1.341012463054118,
+        "final_x": 0.9249340500101708,
+        "q1_lag_of_mean": 15.5,
+        "q5_lag_of_mean": 12.75,
+        "full_event_q1_min": 0.04808079383047862,
+        "full_event_vulnerable_district_min_access": 0.000395995407329087,
+        "full_event_max_diagnostic_load": 2.047772529068672,
+        "full_event_max_rhs_load": 2.0543654411584966,
+        "share_sample_times_any_vulnerable_access_violation": 0.2727272727272727,
+        "share_sample_times_any_load_violation": 0.21818181818181817,
+        "dispatch_min": 0,
+        "dispatch_sum_max": 1.6000000000000008,
+        "state_min": 0.009075356337486644,
+        "state_max": 0.9956070156462169,
+        "finite": true
+      },
+      "0.125": {
+        "resilience_loss": 0.19960354398038657,
+        "RDG": 0.13507135528353698,
+        "T80": 11.5,
+        "m_q1_min": 0.7037075459560741,
+        "max_ov_ratio": 1.3409608769770984,
+        "final_x": 0.9249340503490322,
+        "q1_lag_of_mean": 15.375,
+        "q5_lag_of_mean": 12.625,
+        "full_event_q1_min": 0.04808078830553366,
+        "full_event_vulnerable_district_min_access": 0.0003959946835525152,
+        "full_event_max_diagnostic_load": 2.0477789026250224,
+        "full_event_max_rhs_load": 2.0546155691210455,
+        "share_sample_times_any_vulnerable_access_violation": 0.2743823146944083,
+        "share_sample_times_any_load_violation": 0.21976592977893367,
+        "dispatch_min": 0,
+        "dispatch_sum_max": 1.6000000000000008,
+        "state_min": 0.009075348395745206,
+        "state_max": 0.9956070352581672,
+        "finite": true
+      },
+      "grid_comparison": {
+        "0.5_vs_0.125": {
+          "max_abs_x_mean": 2.115876061015154e-05,
+          "max_abs_x_district": 8.811766313421288e-05,
+          "loss_abs_difference": 9.301937245048686e-06,
+          "RDG_abs_difference": 3.7438473892148494e-06
+        },
+        "0.25_vs_0.125": {
+          "max_abs_x_mean": 9.844550922233353e-07,
+          "max_abs_x_district": 3.3147357664686794e-05,
+          "loss_abs_difference": 1.5929235936129604e-06,
+          "RDG_abs_difference": 7.910621360185388e-07
+        },
+        "criterion": "max mean-functionality difference and absolute loss difference below 1e-3; chosen numerical screening tolerance, not physical validation",
+        "dt_0.25_within_screening_tolerance": true
+      }
+    }
+  },
+  "corrected_main_scenarios": {
+    "Uncontrolled": {
+      "resilience_loss": 0.23981452867939645,
+      "RDG": 0.1475418818028933,
+      "T80": 16.25,
+      "m_q1_min": 0.44396186452196423,
+      "max_ov_ratio": 1.6607622820066055,
+      "final_x": 0.9229433985733959,
+      "q1_lag_of_mean": 20.125,
+      "q5_lag_of_mean": 12,
+      "full_event_q1_min": 0.0263835659057592,
+      "full_event_vulnerable_district_min_access": 4.143981677585267e-05,
+      "full_event_max_diagnostic_load": 2.1132924056359306,
+      "full_event_max_rhs_load": 3.075421524677298,
+      "share_sample_times_any_vulnerable_access_violation": 0.3433029908972692,
+      "share_sample_times_any_load_violation": 0.28998699609882966,
+      "dispatch_min": 0,
+      "dispatch_sum_max": 0,
+      "state_min": 0.003285937655419646,
+      "state_max": 0.9956070352581672,
+      "finite": true,
+      "budget_U": 0,
+      "loss_reduction_vs_unc_pct": 0
+    },
+    "Random NbS": {
+      "resilience_loss": 0.20154726347785132,
+      "RDG": 0.1455847713247198,
+      "T80": 12.625,
+      "m_q1_min": 0.6771833209166248,
+      "max_ov_ratio": 1.428181110312332,
+      "final_x": 0.9249063052220153,
+      "q1_lag_of_mean": 16.375,
+      "q5_lag_of_mean": 12.875,
+      "full_event_q1_min": 0.050676660556376374,
+      "full_event_vulnerable_district_min_access": 0.00018900005225328946,
+      "full_event_max_diagnostic_load": 2.1008400312554087,
+      "full_event_max_rhs_load": 2.199322984236779,
+      "share_sample_times_any_vulnerable_access_violation": 0.2847854356306892,
+      "share_sample_times_any_load_violation": 0.23146944083224968,
+      "dispatch_min": 0,
+      "dispatch_sum_max": 1.6000000000000005,
+      "state_min": 0.009046568905854221,
+      "state_max": 0.9956070352581672,
+      "finite": true,
+      "budget_U": 1.6,
+      "loss_reduction_vs_unc_pct": 15.957025378017828
+    },
+    "Degree-Centrality Grey": {
+      "resilience_loss": 0.20855050627605223,
+      "RDG": 0.16292995782905373,
+      "T80": 13.875,
+      "m_q1_min": 0.6325190457111907,
+      "max_ov_ratio": 1.622069176914961,
+      "final_x": 0.9243515064284765,
+      "q1_lag_of_mean": 17.875,
+      "q5_lag_of_mean": 13.5,
+      "full_event_q1_min": 0.05722937394179075,
+      "full_event_vulnerable_district_min_access": 0.00014445169102389054,
+      "full_event_max_diagnostic_load": 2.0373632890721693,
+      "full_event_max_rhs_load": 2.710244519222523,
+      "share_sample_times_any_vulnerable_access_violation": 0.29908972691807545,
+      "share_sample_times_any_load_violation": 0.2483745123537061,
+      "dispatch_min": 0,
+      "dispatch_sum_max": 1.6,
+      "state_min": 0.009032036899604735,
+      "state_max": 0.9956070352581672,
+      "finite": true,
+      "budget_U": 1.6,
+      "loss_reduction_vs_unc_pct": 13.036750765480313
+    },
+    "Hyperedge Sponge Only": {
+      "resilience_loss": 0.20061039697601843,
+      "RDG": 0.14248426003454084,
+      "T80": 12.375,
+      "m_q1_min": 0.6902235491403287,
+      "max_ov_ratio": 1.374048968336158,
+      "final_x": 0.9248805810025643,
+      "q1_lag_of_mean": 16,
+      "q5_lag_of_mean": 12.875,
+      "full_event_q1_min": 0.05004128918263012,
+      "full_event_vulnerable_district_min_access": 0.000252631798135845,
+      "full_event_max_diagnostic_load": 2.0556983724457885,
+      "full_event_max_rhs_load": 2.285954746285022,
+      "share_sample_times_any_vulnerable_access_violation": 0.2808842652795839,
+      "share_sample_times_any_load_violation": 0.22886866059817945,
+      "dispatch_min": 0,
+      "dispatch_sum_max": 1.6000000000000008,
+      "state_min": 0.00905943729090508,
+      "state_max": 0.9956070352581672,
+      "finite": true,
+      "budget_U": 1.6,
+      "loss_reduction_vs_unc_pct": 16.3476883236667
+    },
+    "BCMR": {
+      "resilience_loss": 0.19960354398038657,
+      "RDG": 0.13507135528353698,
+      "T80": 11.5,
+      "m_q1_min": 0.7037075459560741,
+      "max_ov_ratio": 1.3409608769770984,
+      "final_x": 0.9249340503490322,
+      "q1_lag_of_mean": 15.375,
+      "q5_lag_of_mean": 12.625,
+      "full_event_q1_min": 0.04808078830553366,
+      "full_event_vulnerable_district_min_access": 0.0003959946835525152,
+      "full_event_max_diagnostic_load": 2.0477789026250224,
+      "full_event_max_rhs_load": 2.0546155691210455,
+      "share_sample_times_any_vulnerable_access_violation": 0.2743823146944083,
+      "share_sample_times_any_load_violation": 0.21976592977893367,
+      "dispatch_min": 0,
+      "dispatch_sum_max": 1.6000000000000008,
+      "state_min": 0.009075348395745206,
+      "state_max": 0.9956070352581672,
+      "finite": true,
+      "budget_U": 1.6,
+      "loss_reduction_vs_unc_pct": 16.767534861395823
+    }
+  },
+  "implementation_checks": {
+    "sampled_boundary_sign_checks_pass": true,
+    "noncommensurate_dt_0_3_includes_event_knots": true,
+    "dispatch_activation_and_budget_pass": true,
+    "scope": "Configured NYC scenario and boundary test states only; not a general formal proof."
+  },
+  "full_pipeline": {
+    "complete": true,
+    "protocol": {
+      "transient_integrator": "stage-time and stage-feedback RK4",
+      "transient_dt_h": 0.125,
+      "event_knots_h": [
+        6,
+        8,
+        16,
+        34
+      ],
+      "post_shock_mean": "trapezoidal time average over 16--96 h",
+      "state_dimension": "2N; m and L algebraic",
+      "all_experiments_rerun": true,
+      "early_warning_integrator": "Euler with specified per-step process perturbations",
+      "early_warning_dt_h": 0.25,
+      "full_constant_stress_integrator": "Euler",
+      "full_constant_stress_dt_h": 0.35,
+      "reduced_constant_stress_integrator": "RK4",
+      "reduced_constant_stress_dt_h": 0.25,
+      "overload_ablation": "Only overload damage is disabled; algebraic accessibility and load are still computed and recorded."
+    },
+    "main_summary_differences_vs_independent_rerun": {
+      "Uncontrolled": {
+        "resilience_loss": 0.0,
+        "RDG": 0.0,
+        "T80": 0.0,
+        "m_q1_min": 0.0,
+        "max_ov_ratio": 0.0,
+        "final_x": 0.0
+      },
+      "Random NbS": {
+        "resilience_loss": 0.0,
+        "RDG": 0.0,
+        "T80": 0.0,
+        "m_q1_min": 0.0,
+        "max_ov_ratio": 0.0,
+        "final_x": 0.0
+      },
+      "Degree-Centrality Grey": {
+        "resilience_loss": 0.0,
+        "RDG": 0.0,
+        "T80": 0.0,
+        "m_q1_min": 0.0,
+        "max_ov_ratio": 0.0,
+        "final_x": 0.0
+      },
+      "Hyperedge Sponge Only": {
+        "resilience_loss": 0.0,
+        "RDG": 0.0,
+        "T80": 0.0,
+        "m_q1_min": 0.0,
+        "max_ov_ratio": 0.0,
+        "final_x": 0.0
+      },
+      "BCMR": {
+        "resilience_loss": 0.0,
+        "RDG": 0.0,
+        "T80": 0.0,
+        "m_q1_min": 0.0,
+        "max_ov_ratio": 0.0,
+        "final_x": 0.0
+      }
+    },
+    "trajectory_csv_max_abs_differences": {
+      "t": 0.0,
+      "x_mean": 0.0,
+      "m_mean": 0.0,
+      "m_Q1": 0.0,
+      "m_Q2": 0.0,
+      "m_Q3": 0.0,
+      "m_Q4": 0.0,
+      "m_Q5": 0.0,
+      "ov_max": 0.0
+    },
+    "district_csv_max_abs_differences": {
+      "m_post_unc": 0.0,
+      "m_post_deg": 0.0,
+      "m_post_bcmr": 0.0,
+      "lag_unc": 0.0,
+      "lag_bcmr": 0.0
+    },
+    "source_data_sha256": {
+      "ablation_sensitivity.csv": "6ea1490dab086823bed8d86ddcfb9fcbf39d411b4719ccdf6a5a5a2f75a724e8",
+      "archetype_36cities_results.csv": "87b8bed3dd3b56c280225be49fb74dbb447a62cfc28cfca1e4b1af0d679a36f3",
+      "compound_hazard_matrix.csv": "244fbd589ca25219cee611f2d118262828580dd11e99bd614ee4d6fd6dc8ea0c",
+      "cusp_2d_surface.csv": "f59afb628e3c4a9401cb507a96b9b3e8b104dbf7e0ef20e8d35542bfca79ce02",
+      "dimension_reduction_36cities.csv": "5ef6a6dda0b09af64c3241e07876b7d12a43c18700ff1905232e13846d516870",
+      "district_120_spatiotemporal.csv": "f11bc3b107e764c54dc63164e3f84ac58295a150490309f868bebd0d8ad881fb",
+      "early_warning_sscsdi.csv": "fc5cf9f5b62ca225fadeafcffc172106ce038c0dafd16b6b5f6eae9b5e1fa922",
+      "empirical_36cities_parameters.csv": "9101b527d9703703368ba1b7ce4cc28c9cb6705f53d7a298543f5612c960426a",
+      "equity_quintiles_lorenz.csv": "552764fb0474746597db2508e7ffce35a53145784c65e90ac7378e575b724078",
+      "intervention_pareto.csv": "c1b4d6bc91d8a376260c34653ecfce373074d0bda3ca43a4892d46a47cabb2b5",
+      "nyc_59_community_districts_empirical.csv": "eef660f5f99c10f1f5b06798d2804842edd35539ac06b568e0305039f7400567",
+      "nyc_59cd_spatiotemporal.csv": "f11bc3b107e764c54dc63164e3f84ac58295a150490309f868bebd0d8ad881fb",
+      "phase_diagram_hysteresis.csv": "2a040622aa8b54d592d45b01f9c913071118e98e5753cbab9900d5353393bbe4",
+      "policy_bcr_scenarios.csv": "f786d6c2ced902dc9bd6765d9336ad6b8268862cc8e3882cf207113f27f0288b",
+      "sponge_bcmr_synergy.csv": "96716e7c9a4a2412d2f577161530bb3e282bb50606be379a9d4642053f0aab26",
+      "summary_metrics.json": "5758dab91b6ce8c3bf01e09d395d63aea9e9b8143b9375d74b5bf8713691dce1"
+    },
+    "scope": "All pipeline experiments recomputed. Timestep convergence established only for the three named main NYC strategies; EWS and steady-state solvers retain separately documented algorithms."
+  },
+  "software": {
+    "python": "3.12.0",
+    "numpy": "2.5.3",
+    "pandas": "2.3.3"
+  },
+  "source_sha256": {
+    "host_urm_core.py": "5de87d0e1d5d57584b413f5e37fcfe7dd2fa0097f9b5b2625231c8d09a35abb9",
+    "empirical_urban_data.py": "d6d435a89afaa3185f251902fc62995c443495bf2d28a33d625f1a29c7b2fdda",
+    "run_experiments.py": "bd492e7a10f958057ccfe28139748f5face358ca940002fa71c18ec49ace4a27"
+  },
+  "interpretation": {
+    "empirical_validation": false,
+    "cbf_derivative_constraint_implemented": false,
+    "budget_feasible_in_tested_trajectories": true,
+    "strict_accessibility_and_overload_invariance": false,
+    "reason": "The controller normalizes nonnegative heuristic scores; it has no h-dot constraints or feasible-set projection. Full-event trajectories violate both reference targets.",
+    "remaining_limitations": [
+      "Inputs lack independent observational provenance.",
+      "Timestep convergence checks cover the three named NYC strategies. Full-pipeline rerun status and separate EWS/steady-state algorithms are recorded in full_pipeline.",
+      "No statistical confidence intervals arise from deterministic timestep refinement.",
+      "State clipping remains part of the numerical implementation."
+    ]
+  },
+  "parameters_unchanged_from_archive": true,
+  "fixes": [
+    "Evaluate forcing and feedback at every RK4 stage; split forcing/control events.",
+    "Use dt=0.125 h for all transient pipeline experiments.",
+    "Use trapezoidal time means for post-shock accessibility and RDG.",
+    "Record actual algebraic accessibility/load in overload ablation instead of fictitious constants.",
+    "Export censoring flags and recovered-only T80 summaries."
+  ]
+}

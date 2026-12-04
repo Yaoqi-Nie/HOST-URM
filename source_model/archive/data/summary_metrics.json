@@ -1,0 +1,243 @@
+{
+  "references": {
+    "total_count": 46,
+    "nature_main_count": 12,
+    "nature_sub_count": 34,
+    "scirep_count": 0,
+    "non_nature_count": 0,
+    "strict_seq_ok": true,
+    "unique_dois_ok": true,
+    "scirep_hits": [],
+    "non_nature_hits": []
+  },
+  "dimension_reduction": {
+    "n_cities": 36,
+    "r2": 0.9953404869582693,
+    "rmse": 0.014301645788407391,
+    "mean_abs_err": 0.008321772720285772
+  },
+  "hysteresis_widths": {
+    "Dyadic Baseline (lambda2=0)": 0.0,
+    "HOST-URM (Low Sponge, beta2=3.6)": 0.12500000000000006,
+    "HOST-URM (High Co-Exposure, beta2=5.2)": 0.3250000000000001,
+    "HOST-URM + Sponge Decoupling (f_NbS=0.65)": 0.0
+  },
+  "compound_hazards": {
+    "mean_severe_amplification": 3.1952964185158503,
+    "max_amplification": 4.486444386550555
+  },
+  "archetypes": {
+    "Polycentric Rail-Dense": {
+      "n_cities": 9,
+      "beta1_mean": 5.3832795371778195,
+      "beta1_sd": 0.2783254145449409,
+      "beta2_mean": 1.495746449861499,
+      "beta2_sd": 0.13279396721340087,
+      "f_nbs_mean": 0.46677852320271007,
+      "loss_single_mean": 0.08549601747870988,
+      "loss_single_sd": 0.01593208419651096,
+      "loss_compound_mean": 0.14053764733862234,
+      "loss_compound_sd": 0.030297130364779715,
+      "compound_amp_mean": 1.6441088245640547,
+      "T80_mean": 10.38888888888889,
+      "RDG_mean": 0.08372619607189488
+    },
+    "Monocentric Radial": {
+      "n_cities": 9,
+      "beta1_mean": 4.7672544294688235,
+      "beta1_sd": 0.26013864581615576,
+      "beta2_mean": 2.8116009995145523,
+      "beta2_sd": 0.27781249567750377,
+      "f_nbs_mean": 0.32331431826384105,
+      "loss_single_mean": 0.07503586239013144,
+      "loss_single_sd": 0.01618304120624114,
+      "loss_compound_mean": 0.14649814891507218,
+      "loss_compound_sd": 0.09270166420158225,
+      "compound_amp_mean": 1.8527691630158236,
+      "T80_mean": 11.055555555555555,
+      "RDG_mean": 0.15555150662887432
+    },
+    "Fragmented Coastal-Delta": {
+      "n_cities": 9,
+      "beta1_mean": 3.976231444744729,
+      "beta1_sd": 0.4659342741315022,
+      "beta2_mean": 4.309324858736789,
+      "beta2_sd": 0.40141344122839023,
+      "f_nbs_mean": 0.2885811786426692,
+      "loss_single_mean": 0.35834020038085357,
+      "loss_single_sd": 0.2855082443916617,
+      "loss_compound_mean": 0.644860076323186,
+      "loss_compound_sd": 0.2776539333846515,
+      "compound_amp_mean": 2.548988357244876,
+      "T80_mean": 37.55555555555556,
+      "RDG_mean": 0.03830374704450371
+    },
+    "Sprawling Auto-Grid": {
+      "n_cities": 9,
+      "beta1_mean": 3.1542947668385093,
+      "beta1_sd": 0.19013814098542048,
+      "beta2_mean": 2.9901988332231904,
+      "beta2_sd": 0.2856697822377032,
+      "f_nbs_mean": 0.27340439178174325,
+      "loss_single_mean": 0.16664565020673122,
+      "loss_single_sd": 0.23126334113054092,
+      "loss_compound_mean": 0.7280336240445415,
+      "loss_compound_sd": 0.1782820568575475,
+      "compound_amp_mean": 7.204653390007142,
+      "T80_mean": 25.77777777777778,
+      "RDG_mean": 0.014420125329417808
+    }
+  },
+  "stats_tests": {
+    "p_frag_vs_poly_loss": 0.00020614740103084563,
+    "p_q1_vs_q5_lag": 0.00018515627224636883
+  },
+  "nyc_empirical_validation": {
+    "n_community_districts": 59,
+    "beta1": 4.5835945844209505,
+    "beta2": 4.011309683103257,
+    "spearman_rho_risk_vs_sim_deprivation": 0.3333089802130574,
+    "spearman_p_value": 0.009890307092634887,
+    "q1_mean_lag_unc": 21.75,
+    "q5_mean_lag_unc": 11.045454545454545,
+    "q1_mean_lag_bcmr": 19.333333333333332,
+    "q1_post_m_unc": 0.6098379935639945,
+    "q1_post_m_deg": 0.6380536847585045,
+    "q1_post_m_bcmr": 0.6462251606765106,
+    "top_desert_cds": [
+      "QN14",
+      "QN13",
+      "QN12",
+      "QN07",
+      "BK15"
+    ]
+  },
+  "early_warning": {
+    "tipping_time_h": 63.0,
+    "lead_time_ss_csdi_h": 28.0,
+    "lead_time_ar1_h": 0.0,
+    "roc_by_noise": {
+      "noise_0.01": {
+        "auc_ss_csdi": 1.0,
+        "auc_ar1": 0.94375,
+        "auc_tvar": 1.0
+      },
+      "noise_0.03": {
+        "auc_ss_csdi": 1.0,
+        "auc_ar1": 0.99375,
+        "auc_tvar": 1.0
+      },
+      "noise_0.06": {
+        "auc_ss_csdi": 1.0,
+        "auc_ar1": 0.9925,
+        "auc_tvar": 1.0
+      },
+      "noise_0.10": {
+        "auc_ss_csdi": 1.0,
+        "auc_ar1": 0.99375,
+        "auc_tvar": 1.0
+      }
+    }
+  },
+  "strategies": {
+    "Uncontrolled": {
+      "budget_U": 0.0,
+      "resilience_loss": 0.23954153882908538,
+      "loss_reduction_vs_unc_pct": 0.0,
+      "min_x": 0.20535883066174623,
+      "final_x": 0.922805998602775,
+      "T80": 16.5,
+      "RDG": 0.14696523110476334,
+      "m_q1_min": 0.41688640098453744,
+      "max_ov_ratio": 1.6602091835325794,
+      "q1_lag": 20.5,
+      "q5_lag": 12.5
+    },
+    "Random NbS": {
+      "budget_U": 1.6,
+      "resilience_loss": 0.20130568281658387,
+      "loss_reduction_vs_unc_pct": 15.96209834812119,
+      "min_x": 0.2991943355736717,
+      "final_x": 0.9247723630642312,
+      "T80": 12.5,
+      "RDG": 0.14502865841185275,
+      "m_q1_min": 0.6650782476777809,
+      "max_ov_ratio": 1.4939584867567106,
+      "q1_lag": 17.0,
+      "q5_lag": 13.0
+    },
+    "Degree-Centrality Grey": {
+      "budget_U": 1.6,
+      "resilience_loss": 0.20830938056025974,
+      "loss_reduction_vs_unc_pct": 13.038305765878047,
+      "min_x": 0.2914947075025121,
+      "final_x": 0.9242165876675447,
+      "T80": 14.0,
+      "RDG": 0.16228801900725043,
+      "m_q1_min": 0.6175762226960702,
+      "max_ov_ratio": 1.6290058961583078,
+      "q1_lag": 18.0,
+      "q5_lag": 13.5
+    },
+    "Hyperedge Sponge Only": {
+      "budget_U": 1.6,
+      "resilience_loss": 0.20038271465361682,
+      "loss_reduction_vs_unc_pct": 16.347404448882944,
+      "min_x": 0.29763357309619964,
+      "final_x": 0.9247466240399544,
+      "T80": 12.5,
+      "RDG": 0.14200400396233226,
+      "m_q1_min": 0.6792906056267883,
+      "max_ov_ratio": 1.404569264898422,
+      "q1_lag": 16.0,
+      "q5_lag": 13.0
+    },
+    "BCMR": {
+      "budget_U": 1.6,
+      "resilience_loss": 0.19939144754507543,
+      "loss_reduction_vs_unc_pct": 16.76122290950854,
+      "min_x": 0.2935884633774337,
+      "final_x": 0.9248002066241797,
+      "T80": 12.0,
+      "RDG": 0.13471897019861712,
+      "m_q1_min": 0.6929512852759526,
+      "max_ov_ratio": 1.3512997304708,
+      "q1_lag": 16.0,
+      "q5_lag": 12.5
+    }
+  },
+  "bcr_scenarios": [
+    {
+      "scenario": "10-yr Pluvial",
+      "bcr_grey": 0.02630446788435032,
+      "bcr_bcmr_sponge": 0.21492008037732457,
+      "loss_unc": 0.07940680564492442,
+      "loss_grey": 0.0778125954701153,
+      "loss_bcmr_sponge": 0.06759801001979669
+    },
+    {
+      "scenario": "50-yr Flood",
+      "bcr_grey": 0.3210925908639341,
+      "bcr_bcmr_sponge": 1.0354746906802488,
+      "loss_unc": 0.19015509253828325,
+      "loss_grey": 0.17069493551622664,
+      "loss_bcmr_sponge": 0.1332608787646432
+    },
+    {
+      "scenario": "100-yr Flood",
+      "bcr_grey": 3.6611919723610997,
+      "bcr_bcmr_sponge": 4.009685029865245,
+      "loss_unc": 0.4859479454737184,
+      "loss_grey": 0.264057522906379,
+      "loss_bcmr_sponge": 0.26563558119540825
+    },
+    {
+      "scenario": "Compound Extreme",
+      "bcr_grey": 7.345440085055481,
+      "bcr_bcmr_sponge": 7.60339408243417,
+      "loss_unc": 0.7922723553740335,
+      "loss_grey": 0.34709416840097407,
+      "loss_bcmr_sponge": 0.37450344974578237
+    }
+  ]
+}

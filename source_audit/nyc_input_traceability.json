@@ -1,0 +1,616 @@
+{
+  "audit_time_utc": "2026-12-02T18:58:21.268927+00:00",
+  "scope": "Finite source-traceability check of NYC_59_CDS; official reference datasets are separate from simulation inputs.",
+  "original_rows": 59,
+  "sources": {
+    "boundaries": "https://data.cityofnewyork.us/City-Government/Community-Districts/5crt-au7u",
+    "population": "https://data.cityofnewyork.us/d/xi7c-iiu2",
+    "acs_profiles": "https://data.cityofnewyork.us/d/kvuc-fg9b",
+    "health_profiles": "https://home4.nyc.gov/site/doh/data/data-publications/profiles.page",
+    "hvi": "https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/hvi/",
+    "hvi_download": "https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/hvi/hvi-nta-2020.csv",
+    "canopy": "https://www.nyc.gov/assets/climate/downloads/pdfs/NYC-Urban-Forest-Plan-2026.pdf",
+    "fema_map": "https://www.nyc.gov/site/floodmaps/about/about-flood-maps.page",
+    "stormwater": "https://data.cityofnewyork.us/Environment/NYC-Stormwater-Flood-Maps/9i7c-xyvv/about_data"
+  },
+  "field_audit": [
+    {
+      "field": "cd_code / boundary geometry",
+      "status": "verified geographic correspondence only",
+      "evidence": "Official DCP release 26c; 59 unique district codes exactly match model codes. 12 joint-interest areas excluded. Geometry is unchanged.",
+      "source_keys": [
+        "boundaries"
+      ]
+    },
+    {
+      "field": "lon / lat",
+      "status": "not verified as official centroids",
+      "evidence": "Model uses hardcoded representative coordinates. Official geometry does not establish how these points were chosen; map now uses official polygons instead.",
+      "source_keys": [
+        "boundaries"
+      ]
+    },
+    {
+      "field": "population_k",
+      "status": "original 59 values not traced",
+      "evidence": "No year or Census/ACS table is attached to the original tuples. Official reference file covers 1970–2010, so a different number cannot establish error without matching vintage. Comparison is archived only to prevent conflating the model values with this official table.",
+      "source_keys": [
+        "population",
+        "health_profiles"
+      ]
+    },
+    {
+      "field": "median_income_usd",
+      "status": "original 59 values not traced",
+      "evidence": "Missing ACS vintage, table/variable, geography crosswalk and inflation basis. The identified official ACS profile metadata describes three-year estimates by community district/PUMA; these cannot be assumed identical to exact administrative CDs. The HVI income field is NTA-level.",
+      "source_keys": [
+        "acs_profiles",
+        "hvi",
+        "health_profiles"
+      ]
+    },
+    {
+      "field": "green_canopy_pct",
+      "status": "original 59 values not traced",
+      "evidence": "The code stores fractions despite the pct name; tree canopy, total green space and park area are not interchangeable. Original tuples lack acquisition year, land denominator, raster version or aggregation recipe. The 2026 official Urban Forest Plan documents canopy vintages 2010, 2017 and 2021, but does not verify this hardcoded vector.",
+      "source_keys": [
+        "canopy"
+      ]
+    },
+    {
+      "field": "hvi_score_1to5",
+      "status": "original 59 district scores not traced",
+      "evidence": "Official downloadable HVI data are NTA-level with CDTACode correspondence. Several CDTAs contain multiple NTA HVI ranks; the model does not document any weighting or aggregation from NTA ranks to one CD rank.",
+      "source_keys": [
+        "hvi",
+        "hvi_download"
+      ]
+    },
+    {
+      "field": "flood_ida_fema_norm",
+      "status": "original 59 normalized values not traced",
+      "evidence": "No input flood polygons, Ida observations, exposure denominator, normalization equation or source vintage is attached. FEMA coastal flood maps and rainfall-driven stormwater scenarios describe distinct hazards. Their existence does not validate a combined normalized scalar.",
+      "source_keys": [
+        "fema_map",
+        "stormwater"
+      ]
+    },
+    {
+      "field": "f_nbs / heat_vuln / flood_vuln / income quintile",
+      "status": "documented model transformations, not independently measured inputs",
+      "evidence": "The source code ranks supplied incomes into quintiles, computes f_nbs=clip(1.45*canopy,0.12,0.65), infra_factor=1.18-0.06*quintile, heat_vuln=clip((0.32+0.13*hvi+0.15*(1-f_nbs))*infra_factor,0.35,1.12), flood_vuln=clip(flood_input*infra_factor,0.35,1.15). Coefficients have no item-level calibration record in this file.",
+      "source_keys": []
+    }
+  ],
+  "official_hvi_NTA_rows": 198,
+  "official_hvi_CDTAs_with_multiple_ranks": {
+    "BX04": [
+      "4",
+      "5"
+    ],
+    "BX07": [
+      "3",
+      "4"
+    ],
+    "BX08": [
+      "1",
+      "3",
+      "4"
+    ],
+    "BX10": [
+      "2",
+      "4",
+      "5"
+    ],
+    "BX11": [
+      "3",
+      "4"
+    ],
+    "BK01": [
+      "2",
+      "4"
+    ],
+    "BK02": [
+      "1",
+      "2"
+    ],
+    "BK03": [
+      "3",
+      "4"
+    ],
+    "BK05": [
+      "4",
+      "5"
+    ],
+    "BK06": [
+      "1",
+      "2"
+    ],
+    "BK07": [
+      "1",
+      "2",
+      "3"
+    ],
+    "BK08": [
+      "2",
+      "4"
+    ],
+    "BK09": [
+      "4",
+      "5"
+    ],
+    "BK10": [
+      "2",
+      "3"
+    ],
+    "BK11": [
+      "2",
+      "4"
+    ],
+    "BK12": [
+      "3",
+      "4"
+    ],
+    "BK13": [
+      "4",
+      "5"
+    ],
+    "BK14": [
+      "3",
+      "4"
+    ],
+    "BK15": [
+      "2",
+      "3"
+    ],
+    "BK18": [
+      "3",
+      "4",
+      "5"
+    ],
+    "MN03": [
+      "2",
+      "3"
+    ],
+    "MN04": [
+      "1",
+      "2"
+    ],
+    "MN09": [
+      "2",
+      "3"
+    ],
+    "MN11": [
+      "4",
+      "5"
+    ],
+    "MN12": [
+      "1",
+      "2",
+      "3"
+    ],
+    "QN01": [
+      "2",
+      "3"
+    ],
+    "QN02": [
+      "2",
+      "3"
+    ],
+    "QN03": [
+      "2",
+      "3",
+      "4"
+    ],
+    "QN05": [
+      "2",
+      "3"
+    ],
+    "QN06": [
+      "2",
+      "3"
+    ],
+    "QN07": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "QN08": [
+      "1",
+      "2"
+    ],
+    "QN09": [
+      "1",
+      "3",
+      "4"
+    ],
+    "QN10": [
+      "2",
+      "3"
+    ],
+    "QN11": [
+      "1",
+      "3"
+    ],
+    "QN13": [
+      "2",
+      "3",
+      "4"
+    ],
+    "QN14": [
+      "3",
+      "4",
+      "5"
+    ],
+    "SI01": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "SI02": [
+      "1",
+      "2"
+    ]
+  },
+  "population_comparison_2010": [
+    {
+      "cd_code": "MN01",
+      "model_population": 78000.0,
+      "official_2010_population": 60978,
+      "equal": false
+    },
+    {
+      "cd_code": "MN02",
+      "model_population": 92000.0,
+      "official_2010_population": 90016,
+      "equal": false
+    },
+    {
+      "cd_code": "MN03",
+      "model_population": 163000.0,
+      "official_2010_population": 163277,
+      "equal": false
+    },
+    {
+      "cd_code": "MN04",
+      "model_population": 131000.0,
+      "official_2010_population": 103245,
+      "equal": false
+    },
+    {
+      "cd_code": "MN05",
+      "model_population": 63000.0,
+      "official_2010_population": 51673,
+      "equal": false
+    },
+    {
+      "cd_code": "MN06",
+      "model_population": 155000.0,
+      "official_2010_population": 142745,
+      "equal": false
+    },
+    {
+      "cd_code": "MN07",
+      "model_population": 222000.0,
+      "official_2010_population": 209084,
+      "equal": false
+    },
+    {
+      "cd_code": "MN08",
+      "model_population": 228000.0,
+      "official_2010_population": 219920,
+      "equal": false
+    },
+    {
+      "cd_code": "MN09",
+      "model_population": 110000.0,
+      "official_2010_population": 110193,
+      "equal": false
+    },
+    {
+      "cd_code": "MN10",
+      "model_population": 130000.0,
+      "official_2010_population": 115723,
+      "equal": false
+    },
+    {
+      "cd_code": "MN11",
+      "model_population": 125000.0,
+      "official_2010_population": 120511,
+      "equal": false
+    },
+    {
+      "cd_code": "MN12",
+      "model_population": 198000.0,
+      "official_2010_population": 190020,
+      "equal": false
+    },
+    {
+      "cd_code": "BX01",
+      "model_population": 102000.0,
+      "official_2010_population": 91497,
+      "equal": false
+    },
+    {
+      "cd_code": "BX02",
+      "model_population": 58000.0,
+      "official_2010_population": 52246,
+      "equal": false
+    },
+    {
+      "cd_code": "BX03",
+      "model_population": 94000.0,
+      "official_2010_population": 79762,
+      "equal": false
+    },
+    {
+      "cd_code": "BX04",
+      "model_population": 150000.0,
+      "official_2010_population": 146441,
+      "equal": false
+    },
+    {
+      "cd_code": "BX05",
+      "model_population": 138000.0,
+      "official_2010_population": 128200,
+      "equal": false
+    },
+    {
+      "cd_code": "BX06",
+      "model_population": 89000.0,
+      "official_2010_population": 83268,
+      "equal": false
+    },
+    {
+      "cd_code": "BX07",
+      "model_population": 146000.0,
+      "official_2010_population": 139286,
+      "equal": false
+    },
+    {
+      "cd_code": "BX08",
+      "model_population": 108000.0,
+      "official_2010_population": 101731,
+      "equal": false
+    },
+    {
+      "cd_code": "BX09",
+      "model_population": 188000.0,
+      "official_2010_population": 172298,
+      "equal": false
+    },
+    {
+      "cd_code": "BX10",
+      "model_population": 126000.0,
+      "official_2010_population": 120392,
+      "equal": false
+    },
+    {
+      "cd_code": "BX11",
+      "model_population": 122000.0,
+      "official_2010_population": 113232,
+      "equal": false
+    },
+    {
+      "cd_code": "BX12",
+      "model_population": 163000.0,
+      "official_2010_population": 152344,
+      "equal": false
+    },
+    {
+      "cd_code": "BK01",
+      "model_population": 204000.0,
+      "official_2010_population": 173083,
+      "equal": false
+    },
+    {
+      "cd_code": "BK02",
+      "model_population": 145000.0,
+      "official_2010_population": 99617,
+      "equal": false
+    },
+    {
+      "cd_code": "BK03",
+      "model_population": 173000.0,
+      "official_2010_population": 152985,
+      "equal": false
+    },
+    {
+      "cd_code": "BK04",
+      "model_population": 122000.0,
+      "official_2010_population": 112634,
+      "equal": false
+    },
+    {
+      "cd_code": "BK05",
+      "model_population": 200000.0,
+      "official_2010_population": 182896,
+      "equal": false
+    },
+    {
+      "cd_code": "BK06",
+      "model_population": 116000.0,
+      "official_2010_population": 104709,
+      "equal": false
+    },
+    {
+      "cd_code": "BK07",
+      "model_population": 138000.0,
+      "official_2010_population": 126230,
+      "equal": false
+    },
+    {
+      "cd_code": "BK08",
+      "model_population": 108000.0,
+      "official_2010_population": 96317,
+      "equal": false
+    },
+    {
+      "cd_code": "BK09",
+      "model_population": 104000.0,
+      "official_2010_population": 98429,
+      "equal": false
+    },
+    {
+      "cd_code": "BK10",
+      "model_population": 136000.0,
+      "official_2010_population": 124491,
+      "equal": false
+    },
+    {
+      "cd_code": "BK11",
+      "model_population": 198000.0,
+      "official_2010_population": 181981,
+      "equal": false
+    },
+    {
+      "cd_code": "BK12",
+      "model_population": 198000.0,
+      "official_2010_population": 191382,
+      "equal": false
+    },
+    {
+      "cd_code": "BK13",
+      "model_population": 112000.0,
+      "official_2010_population": 104278,
+      "equal": false
+    },
+    {
+      "cd_code": "BK14",
+      "model_population": 164000.0,
+      "official_2010_population": 160664,
+      "equal": false
+    },
+    {
+      "cd_code": "BK15",
+      "model_population": 168000.0,
+      "official_2010_population": 159650,
+      "equal": false
+    },
+    {
+      "cd_code": "BK16",
+      "model_population": 99000.0,
+      "official_2010_population": 86468,
+      "equal": false
+    },
+    {
+      "cd_code": "BK17",
+      "model_population": 146000.0,
+      "official_2010_population": 155252,
+      "equal": false
+    },
+    {
+      "cd_code": "BK18",
+      "model_population": 212000.0,
+      "official_2010_population": 193543,
+      "equal": false
+    },
+    {
+      "cd_code": "QN01",
+      "model_population": 196000.0,
+      "official_2010_population": 191105,
+      "equal": false
+    },
+    {
+      "cd_code": "QN02",
+      "model_population": 138000.0,
+      "official_2010_population": 113200,
+      "equal": false
+    },
+    {
+      "cd_code": "QN03",
+      "model_population": 179000.0,
+      "official_2010_population": 171576,
+      "equal": false
+    },
+    {
+      "cd_code": "QN04",
+      "model_population": 181000.0,
+      "official_2010_population": 172598,
+      "equal": false
+    },
+    {
+      "cd_code": "QN05",
+      "model_population": 178000.0,
+      "official_2010_population": 169190,
+      "equal": false
+    },
+    {
+      "cd_code": "QN06",
+      "model_population": 121000.0,
+      "official_2010_population": 113257,
+      "equal": false
+    },
+    {
+      "cd_code": "QN07",
+      "model_population": 256000.0,
+      "official_2010_population": 247354,
+      "equal": false
+    },
+    {
+      "cd_code": "QN08",
+      "model_population": 165000.0,
+      "official_2010_population": 151107,
+      "equal": false
+    },
+    {
+      "cd_code": "QN09",
+      "model_population": 151000.0,
+      "official_2010_population": 143317,
+      "equal": false
+    },
+    {
+      "cd_code": "QN10",
+      "model_population": 132000.0,
+      "official_2010_population": 122396,
+      "equal": false
+    },
+    {
+      "cd_code": "QN11",
+      "model_population": 121000.0,
+      "official_2010_population": 116431,
+      "equal": false
+    },
+    {
+      "cd_code": "QN12",
+      "model_population": 256000.0,
+      "official_2010_population": 225919,
+      "equal": false
+    },
+    {
+      "cd_code": "QN13",
+      "model_population": 199000.0,
+      "official_2010_population": 188593,
+      "equal": false
+    },
+    {
+      "cd_code": "QN14",
+      "model_population": 124000.0,
+      "official_2010_population": 114978,
+      "equal": false
+    },
+    {
+      "cd_code": "SI01",
+      "model_population": 189000.0,
+      "official_2010_population": 175756,
+      "equal": false
+    },
+    {
+      "cd_code": "SI02",
+      "model_population": 140000.0,
+      "official_2010_population": 132003,
+      "equal": false
+    },
+    {
+      "cd_code": "SI03",
+      "model_population": 166000.0,
+      "official_2010_population": 160209,
+      "equal": false
+    }
+  ],
+  "population_exact_matches_to_2010": 0,
+  "interpretation": "Boundary provenance is resolved. None of the original 59-entry numerical demographic/hazard/environmental vectors is certified by this audit. Report the network as an illustrative scenario informed by public-source categories, not a calibrated observational reconstruction.",
+  "no_model_inputs_changed": true
+}

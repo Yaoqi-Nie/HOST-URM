@@ -1,0 +1,48 @@
+NYC 59-DISTRICT INPUT TRACEABILITY AUDIT
+2026-12-02T18:58:21.268927+00:00
+
+Boundary provenance is resolved. None of the original 59-entry numerical demographic/hazard/environmental vectors is certified by this audit. Report the network as an illustrative scenario informed by public-source categories, not a calibrated observational reconstruction.
+
+FIELD FINDINGS
+
+cd_code / boundary geometry: verified geographic correspondence only
+Official DCP release 26c; 59 unique district codes exactly match model codes. 12 joint-interest areas excluded. Geometry is unchanged.
+https://data.cityofnewyork.us/City-Government/Community-Districts/5crt-au7u
+
+lon / lat: not verified as official centroids
+Model uses hardcoded representative coordinates. Official geometry does not establish how these points were chosen; map now uses official polygons instead.
+https://data.cityofnewyork.us/City-Government/Community-Districts/5crt-au7u
+
+population_k: original 59 values not traced
+No year or Census/ACS table is attached to the original tuples. Official reference file covers 1970–2010, so a different number cannot establish error without matching vintage. Comparison is archived only to prevent conflating the model values with this official table.
+https://data.cityofnewyork.us/d/xi7c-iiu2
+https://home4.nyc.gov/site/doh/data/data-publications/profiles.page
+
+median_income_usd: original 59 values not traced
+Missing ACS vintage, table/variable, geography crosswalk and inflation basis. The identified official ACS profile metadata describes three-year estimates by community district/PUMA; these cannot be assumed identical to exact administrative CDs. The HVI income field is NTA-level.
+https://data.cityofnewyork.us/d/kvuc-fg9b
+https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/hvi/
+https://home4.nyc.gov/site/doh/data/data-publications/profiles.page
+
+green_canopy_pct: original 59 values not traced
+The code stores fractions despite the pct name; tree canopy, total green space and park area are not interchangeable. Original tuples lack acquisition year, land denominator, raster version or aggregation recipe. The 2026 official Urban Forest Plan documents canopy vintages 2010, 2017 and 2021, but does not verify this hardcoded vector.
+https://www.nyc.gov/assets/climate/downloads/pdfs/NYC-Urban-Forest-Plan-2026.pdf
+
+hvi_score_1to5: original 59 district scores not traced
+Official downloadable HVI data are NTA-level with CDTACode correspondence. Several CDTAs contain multiple NTA HVI ranks; the model does not document any weighting or aggregation from NTA ranks to one CD rank.
+https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/hvi/
+https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/hvi/hvi-nta-2020.csv
+
+flood_ida_fema_norm: original 59 normalized values not traced
+No input flood polygons, Ida observations, exposure denominator, normalization equation or source vintage is attached. FEMA coastal flood maps and rainfall-driven stormwater scenarios describe distinct hazards. Their existence does not validate a combined normalized scalar.
+https://www.nyc.gov/site/floodmaps/about/about-flood-maps.page
+https://data.cityofnewyork.us/Environment/NYC-Stormwater-Flood-Maps/9i7c-xyvv/about_data
+
+f_nbs / heat_vuln / flood_vuln / income quintile: documented model transformations, not independently measured inputs
+The source code ranks supplied incomes into quintiles, computes f_nbs=clip(1.45*canopy,0.12,0.65), infra_factor=1.18-0.06*quintile, heat_vuln=clip((0.32+0.13*hvi+0.15*(1-f_nbs))*infra_factor,0.35,1.12), flood_vuln=clip(flood_input*infra_factor,0.35,1.15). Coefficients have no item-level calibration record in this file.
+
+Official HVI NTA rows: 198; model-matched CDTAs with multiple NTA ranks: 39.
+Exact population matches to official 2010 table: 0/59. Model population vintage is unspecified; this is not a same-year validation.
+
+Official reference downloads, original metadata, resolved URLs, access timestamps and SHA-256 hashes are in official_input_reference_downloads.json. The Community Health Profiles workbook is archived as a candidate source, not used to certify model values.
+No model data changed.

@@ -1,0 +1,6 @@
+{
+  "SFig1": {
+    "title": "Independent systemwide mobility benchmark around Hurricane Ida.",
+    "caption": "Independent systemwide mobility benchmark around Hurricane Ida. Official daily estimated ridership for subway (a), bus (b), Long Island Rail Road (c) and Metro-North Railroad (d), 25 August to 15 September 2021, divided by a fixed weekday-specific baseline. Each baseline is the median of the four most recent matching weekdays strictly before 1 September 2021, using data downloaded for 1 August to 15 September. Navy lines connect daily estimates; the horizontal dashed line denotes baseline 1.0. Burgundy markers identify 2 September and ochre diamonds identify Labor Day, 6 September. Source: MTA daily ridership dataset vxuj-8kew, downloaded 3 December 2026. This external benchmark describes aggregate mobility, not district accessibility or lifeline function, and is not used to fit or validate HOST-URM. Holiday effects, pandemic travel patterns and other demand changes prevent causal attribution from this descriptive series alone."
+  }
+}

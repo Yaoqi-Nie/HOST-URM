@@ -1,0 +1,369 @@
+{
+  "source": "MTA Daily Ridership Data: 2020 - 2025",
+  "dataset_id": "vxuj-8kew",
+  "catalog_url": "https://catalog.data.gov/dataset/mta-daily-ridership-data-2020-2025",
+  "rows": 46,
+  "date_range": [
+    "2021-08-01",
+    "2021-09-15"
+  ],
+  "normalization": "Fixed median of the four most recent matching weekdays strictly before 2021-09-01 for each mode; daily observations divided by that median.",
+  "baseline_details": {
+    "Subway": {
+      "weekday_medians": {
+        "0": 2288530.5,
+        "1": 2452279.5,
+        "2": 2487102.0,
+        "3": 2464363.0,
+        "4": 2443218.0,
+        "5": 1716626.0,
+        "6": 1366225.5
+      },
+      "dates_by_weekday": {
+        "0": [
+          "2021-08-09",
+          "2021-08-16",
+          "2021-08-23",
+          "2021-08-30"
+        ],
+        "1": [
+          "2021-08-10",
+          "2021-08-17",
+          "2021-08-24",
+          "2021-08-31"
+        ],
+        "2": [
+          "2021-08-04",
+          "2021-08-11",
+          "2021-08-18",
+          "2021-08-25"
+        ],
+        "3": [
+          "2021-08-05",
+          "2021-08-12",
+          "2021-08-19",
+          "2021-08-26"
+        ],
+        "4": [
+          "2021-08-06",
+          "2021-08-13",
+          "2021-08-20",
+          "2021-08-27"
+        ],
+        "5": [
+          "2021-08-07",
+          "2021-08-14",
+          "2021-08-21",
+          "2021-08-28"
+        ],
+        "6": [
+          "2021-08-08",
+          "2021-08-15",
+          "2021-08-22",
+          "2021-08-29"
+        ]
+      }
+    },
+    "Bus": {
+      "weekday_medians": {
+        "0": 1176562.0,
+        "1": 1240277.0,
+        "2": 1241324.0,
+        "3": 1223331.0,
+        "4": 1186367.0,
+        "5": 817083.0,
+        "6": 614427.5
+      },
+      "dates_by_weekday": {
+        "0": [
+          "2021-08-09",
+          "2021-08-16",
+          "2021-08-23",
+          "2021-08-30"
+        ],
+        "1": [
+          "2021-08-10",
+          "2021-08-17",
+          "2021-08-24",
+          "2021-08-31"
+        ],
+        "2": [
+          "2021-08-04",
+          "2021-08-11",
+          "2021-08-18",
+          "2021-08-25"
+        ],
+        "3": [
+          "2021-08-05",
+          "2021-08-12",
+          "2021-08-19",
+          "2021-08-26"
+        ],
+        "4": [
+          "2021-08-06",
+          "2021-08-13",
+          "2021-08-20",
+          "2021-08-27"
+        ],
+        "5": [
+          "2021-08-07",
+          "2021-08-14",
+          "2021-08-21",
+          "2021-08-28"
+        ],
+        "6": [
+          "2021-08-08",
+          "2021-08-15",
+          "2021-08-22",
+          "2021-08-29"
+        ]
+      }
+    },
+    "LIRR": {
+      "weekday_medians": {
+        "0": 116972.5,
+        "1": 126567.5,
+        "2": 121704.0,
+        "3": 119858.0,
+        "4": 123543.5,
+        "5": 74253.5,
+        "6": 64949.0
+      },
+      "dates_by_weekday": {
+        "0": [
+          "2021-08-09",
+          "2021-08-16",
+          "2021-08-23",
+          "2021-08-30"
+        ],
+        "1": [
+          "2021-08-10",
+          "2021-08-17",
+          "2021-08-24",
+          "2021-08-31"
+        ],
+        "2": [
+          "2021-08-04",
+          "2021-08-11",
+          "2021-08-18",
+          "2021-08-25"
+        ],
+        "3": [
+          "2021-08-05",
+          "2021-08-12",
+          "2021-08-19",
+          "2021-08-26"
+        ],
+        "4": [
+          "2021-08-06",
+          "2021-08-13",
+          "2021-08-20",
+          "2021-08-27"
+        ],
+        "5": [
+          "2021-08-07",
+          "2021-08-14",
+          "2021-08-21",
+          "2021-08-28"
+        ],
+        "6": [
+          "2021-08-08",
+          "2021-08-15",
+          "2021-08-22",
+          "2021-08-29"
+        ]
+      }
+    },
+    "Metro-North": {
+      "weekday_medians": {
+        "0": 96345.5,
+        "1": 99137.0,
+        "2": 96295.0,
+        "3": 92037.5,
+        "4": 95697.0,
+        "5": 59823.5,
+        "6": 54166.5
+      },
+      "dates_by_weekday": {
+        "0": [
+          "2021-08-09",
+          "2021-08-16",
+          "2021-08-23",
+          "2021-08-30"
+        ],
+        "1": [
+          "2021-08-10",
+          "2021-08-17",
+          "2021-08-24",
+          "2021-08-31"
+        ],
+        "2": [
+          "2021-08-04",
+          "2021-08-11",
+          "2021-08-18",
+          "2021-08-25"
+        ],
+        "3": [
+          "2021-08-05",
+          "2021-08-12",
+          "2021-08-19",
+          "2021-08-26"
+        ],
+        "4": [
+          "2021-08-06",
+          "2021-08-13",
+          "2021-08-20",
+          "2021-08-27"
+        ],
+        "5": [
+          "2021-08-07",
+          "2021-08-14",
+          "2021-08-21",
+          "2021-08-28"
+        ],
+        "6": [
+          "2021-08-08",
+          "2021-08-15",
+          "2021-08-22",
+          "2021-08-29"
+        ]
+      }
+    }
+  },
+  "key_dates": {
+    "Subway": {
+      "2021-09-01": {
+        "estimated_ridership": 2294448,
+        "weekday_baseline": 2487102.0,
+        "normalized_ratio": 0.9225387619808114,
+        "percent_difference": -7.746123801918858
+      },
+      "2021-09-02": {
+        "estimated_ridership": 1661558,
+        "weekday_baseline": 2464363.0,
+        "normalized_ratio": 0.6742342747395574,
+        "percent_difference": -32.57657252604426
+      },
+      "2021-09-03": {
+        "estimated_ridership": 2390392,
+        "weekday_baseline": 2443218.0,
+        "normalized_ratio": 0.9783785155479372,
+        "percent_difference": -2.16214844520628
+      },
+      "2021-09-06": {
+        "estimated_ridership": 1521388,
+        "weekday_baseline": 2288530.5,
+        "normalized_ratio": 0.6647881686523295,
+        "percent_difference": -33.52118313476705
+      },
+      "2021-09-09": {
+        "estimated_ridership": 2702713,
+        "weekday_baseline": 2464363.0,
+        "normalized_ratio": 1.0967187058075454,
+        "percent_difference": 9.671870580754538
+      }
+    },
+    "Bus": {
+      "2021-09-01": {
+        "estimated_ridership": 1086148,
+        "weekday_baseline": 1241324.0,
+        "normalized_ratio": 0.8749915412897842,
+        "percent_difference": -12.500845871021582
+      },
+      "2021-09-02": {
+        "estimated_ridership": 1188941,
+        "weekday_baseline": 1223331.0,
+        "normalized_ratio": 0.9718882297595663,
+        "percent_difference": -2.8111770240433653
+      },
+      "2021-09-03": {
+        "estimated_ridership": 1221668,
+        "weekday_baseline": 1186367.0,
+        "normalized_ratio": 1.0297555478195195,
+        "percent_difference": 2.97555478195195
+      },
+      "2021-09-06": {
+        "estimated_ridership": 733947,
+        "weekday_baseline": 1176562.0,
+        "normalized_ratio": 0.6238064802364857,
+        "percent_difference": -37.61935197635143
+      },
+      "2021-09-09": {
+        "estimated_ridership": 1249341,
+        "weekday_baseline": 1223331.0,
+        "normalized_ratio": 1.0212616209349719,
+        "percent_difference": 2.126162093497186
+      }
+    },
+    "LIRR": {
+      "2021-09-01": {
+        "estimated_ridership": 118437,
+        "weekday_baseline": 121704.0,
+        "normalized_ratio": 0.9731561822125814,
+        "percent_difference": -2.6843817787418622
+      },
+      "2021-09-02": {
+        "estimated_ridership": 105647,
+        "weekday_baseline": 119858.0,
+        "normalized_ratio": 0.881434697725642,
+        "percent_difference": -11.856530227435801
+      },
+      "2021-09-03": {
+        "estimated_ridership": 139807,
+        "weekday_baseline": 123543.5,
+        "normalized_ratio": 1.1316418913176332,
+        "percent_difference": 13.164189131763315
+      },
+      "2021-09-06": {
+        "estimated_ridership": 77906,
+        "weekday_baseline": 116972.5,
+        "normalized_ratio": 0.6660197909765115,
+        "percent_difference": -33.39802090234885
+      },
+      "2021-09-09": {
+        "estimated_ridership": 139547,
+        "weekday_baseline": 119858.0,
+        "normalized_ratio": 1.1642693854394366,
+        "percent_difference": 16.42693854394366
+      }
+    },
+    "Metro-North": {
+      "2021-09-01": {
+        "estimated_ridership": 90598,
+        "weekday_baseline": 96295.0,
+        "normalized_ratio": 0.9408380497429774,
+        "percent_difference": -5.916195025702264
+      },
+      "2021-09-02": {
+        "estimated_ridership": 37898,
+        "weekday_baseline": 92037.5,
+        "normalized_ratio": 0.4117669428222192,
+        "percent_difference": -58.82330571777808
+      },
+      "2021-09-03": {
+        "estimated_ridership": 97937,
+        "weekday_baseline": 95697.0,
+        "normalized_ratio": 1.0234072123473046,
+        "percent_difference": 2.3407212347304585
+      },
+      "2021-09-06": {
+        "estimated_ridership": 51338,
+        "weekday_baseline": 96345.5,
+        "normalized_ratio": 0.532853117166863,
+        "percent_difference": -46.7146882833137
+      },
+      "2021-09-09": {
+        "estimated_ridership": 111708,
+        "weekday_baseline": 92037.5,
+        "normalized_ratio": 1.213722667391009,
+        "percent_difference": 21.37226673910091
+      }
+    }
+  },
+  "limitations": [
+    "Systemwide estimated ridership measures trips and demand, not district lifeline functionality or accessibility.",
+    "No parameter fitting or model-validation score.",
+    "2021-09-06 Labor Day is flagged, not ordinary recovery.",
+    "Seasonality, return-to-work/school, pandemic behavior and other weather are uncontrolled; declines cannot be exclusively attributed to Ida."
+  ]
+}

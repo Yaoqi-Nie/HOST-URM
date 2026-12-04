@@ -1,0 +1,28 @@
+SCIENCE VALIDATION: numerical implementation and model scope
+Archived inputs and parameters were not tuned.
+Legacy dt=0.5 output reproduces the archived summary/CSV to numerical roundoff.
+
+Uncontrolled
+  dt=0.5: loss=0.239823294, RDG=0.147546369, T80=16.500
+  dt=0.25: loss=0.239816054, RDG=0.147542853, T80=16.500
+  dt=0.125: loss=0.239814529, RDG=0.147541882, T80=16.250
+  Comparison: {"0.5_vs_0.125": {"max_abs_x_mean": 2.115876061015154e-05, "max_abs_x_district": 7.230421892012728e-05, "loss_abs_difference": 8.764894829371705e-06, "RDG_abs_difference": 4.487518386664391e-06}, "0.25_vs_0.125": {"max_abs_x_mean": 9.844550922233353e-07, "max_abs_x_district": 1.5276794356124113e-05, "loss_abs_difference": 1.5251394029081045e-06, "RDG_abs_difference": 9.707981991624592e-07}, "criterion": "max mean-functionality difference and absolute loss difference below 1e-3; chosen numerical screening tolerance, not physical validation", "dt_0.25_within_screening_tolerance": true}
+Degree-Centrality Grey
+  dt=0.5: loss=0.208559572, RDG=0.162933231, T80=14.000
+  dt=0.25: loss=0.208552132, RDG=0.162930585, T80=14.000
+  dt=0.125: loss=0.208550506, RDG=0.162929958, T80=13.875
+  Comparison: {"0.5_vs_0.125": {"max_abs_x_mean": 2.115876061015154e-05, "max_abs_x_district": 7.230421892012728e-05, "loss_abs_difference": 9.0660902650197e-06, "RDG_abs_difference": 3.2735328372446304e-06}, "0.25_vs_0.125": {"max_abs_x_mean": 9.844550922233353e-07, "max_abs_x_district": 2.3510033510712458e-05, "loss_abs_difference": 1.6258419875958552e-06, "RDG_abs_difference": 6.271693200332606e-07}, "criterion": "max mean-functionality difference and absolute loss difference below 1e-3; chosen numerical screening tolerance, not physical validation", "dt_0.25_within_screening_tolerance": true}
+BCMR
+  dt=0.5: loss=0.199612846, RDG=0.135075099, T80=11.500
+  dt=0.25: loss=0.199605137, RDG=0.135072146, T80=11.500
+  dt=0.125: loss=0.199603544, RDG=0.135071355, T80=11.500
+  Comparison: {"0.5_vs_0.125": {"max_abs_x_mean": 2.115876061015154e-05, "max_abs_x_district": 8.811766313421288e-05, "loss_abs_difference": 9.301937245048686e-06, "RDG_abs_difference": 3.7438473892148494e-06}, "0.25_vs_0.125": {"max_abs_x_mean": 9.844550922233353e-07, "max_abs_x_district": 3.3147357664686794e-05, "loss_abs_difference": 1.5929235936129604e-06, "RDG_abs_difference": 7.910621360185388e-07}, "criterion": "max mean-functionality difference and absolute loss difference below 1e-3; chosen numerical screening tolerance, not physical validation", "dt_0.25_within_screening_tolerance": true}
+
+Budget non-negativity and sum<=1.6 passed for all tested trajectories. This is not a CBF certificate.
+The algorithm contains no barrier derivative constraint and full-event accessibility and load violations remain.
+Corrected main-scene independent reruns are in validation_data/. All pipeline source data are separately regenerated in source_model/data; original data are retained in source_model/archive/data.
+Full-pipeline rerun complete: True
+EWS remains Euler dt=0.25 h; full constant-stress steady model remains Euler dt=0.35 h; reduced steady model remains RK4 dt=0.25 h. Their timestep convergence was not established by these main-scene checks.
+No empirical calibration or observed-event validation was performed.
+
+Implemented fixes: per-stage forcing and feedback, event splitting, transient dt=0.125 h, time-integrated post-shock means, actual overload-ablation diagnostics, and explicit recovery censoring flags. Physical ModelParams coefficients are unchanged from the archive.

@@ -1,0 +1,54 @@
+[
+  {
+    "local_file": "official_population_1970_2010.csv",
+    "download_url": "https://data.cityofnewyork.us/api/v3/views/xi7c-iiu2/export.csv?accessType=DOWNLOAD",
+    "landing_page": "https://data.cityofnewyork.us/d/xi7c-iiu2",
+    "accessed_utc": "2026-12-02T18:52:55.014621+00:00",
+    "usage": "Reference source only; no original model values replaced or claimed verified.",
+    "resolved_url": "https://data.cityofnewyork.us/api/v3/views/xi7c-iiu2/export.csv?accessType=DOWNLOAD",
+    "content_type": "text/csv; charset=utf-8",
+    "last_modified": "Wed, 02 Dec 2026 18:53:02 GMT",
+    "status": "downloaded",
+    "bytes": 5529,
+    "sha256": "66a388f7fc1edaaaeaaa403a78769155a4f964d6a4a3117f8d6f529facb43809"
+  },
+  {
+    "local_file": "official_hvi_nta_2020.csv",
+    "download_url": "https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/hvi/hvi-nta-2020.csv",
+    "landing_page": "https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/hvi/",
+    "accessed_utc": "2026-12-02T18:53:01.166476+00:00",
+    "usage": "Reference source only; no original model values replaced or claimed verified.",
+    "resolved_url": "https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/hvi/hvi-nta-2020.csv",
+    "content_type": "application/octet-stream",
+    "last_modified": "Thu, 09 May 2024 17:46:19 GMT",
+    "status": "downloaded",
+    "bytes": 24819,
+    "sha256": "c808100bf9afd87d631bda4935ae25917249342daab3e3a337161b0999c8df16"
+  },
+  {
+    "local_file": "official_community_health_profiles_2026.xlsx",
+    "download_url": "https://home4.nyc.gov/assets/doh/downloads/excel/episrv/2026-chp-pud.xlsx",
+    "landing_page": "https://home4.nyc.gov/site/doh/data/data-publications/profiles.page",
+    "accessed_utc": "2026-12-02T18:53:08.117125+00:00",
+    "usage": "Reference source only; no original model values replaced or claimed verified.",
+    "resolved_url": "https://home4.nyc.gov/assets/doh/downloads/excel/episrv/2026-chp-pud.xlsx",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "last_modified": "Tue, 21 Jul 2026 19:47:21 GMT",
+    "status": "downloaded",
+    "bytes": 291402,
+    "sha256": "acf22ce72413185fdaae94f987881f2c3699025a8e78748b2b9695b9bfaf0dbd"
+  },
+  {
+    "local_file": "official_acs_profile_metadata.json",
+    "download_url": "https://data.cityofnewyork.us/api/views/kvuc-fg9b.json",
+    "landing_page": "https://data.cityofnewyork.us/d/kvuc-fg9b",
+    "accessed_utc": "2026-12-02T18:53:14.992509+00:00",
+    "usage": "Reference source only; no original model values replaced or claimed verified.",
+    "resolved_url": "https://data.cityofnewyork.us/api/views/kvuc-fg9b.json",
+    "content_type": "application/json; charset=utf-8",
+    "last_modified": null,
+    "status": "downloaded",
+    "bytes": 4064,
+    "sha256": "88e24d23bdd50f2a33941df92fe84dd1cee317d8215af5f5a19c4a08c4e52038"
+  }
+]

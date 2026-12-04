@@ -1,0 +1,117 @@
+{
+  "implementation": {
+    "sampled_boundary_sign_checks_pass": true,
+    "noncommensurate_dt_0_3_includes_event_knots": true,
+    "dispatch_activation_and_budget_pass": true,
+    "scope": "Configured NYC scenario and boundary test states only; not a general formal proof."
+  },
+  "pipeline": {
+    "complete": true,
+    "protocol": {
+      "transient_integrator": "stage-time and stage-feedback RK4",
+      "transient_dt_h": 0.125,
+      "event_knots_h": [
+        6,
+        8,
+        16,
+        34
+      ],
+      "post_shock_mean": "trapezoidal time average over 16--96 h",
+      "state_dimension": "2N; m and L algebraic",
+      "all_experiments_rerun": true,
+      "early_warning_integrator": "Euler with specified per-step process perturbations",
+      "early_warning_dt_h": 0.25,
+      "full_constant_stress_integrator": "Euler",
+      "full_constant_stress_dt_h": 0.35,
+      "reduced_constant_stress_integrator": "RK4",
+      "reduced_constant_stress_dt_h": 0.25,
+      "overload_ablation": "Only overload damage is disabled; algebraic accessibility and load are still computed and recorded."
+    },
+    "main_summary_differences_vs_independent_rerun": {
+      "Uncontrolled": {
+        "resilience_loss": 0,
+        "RDG": 0,
+        "T80": 0,
+        "m_q1_min": 0,
+        "max_ov_ratio": 0,
+        "final_x": 0
+      },
+      "Random NbS": {
+        "resilience_loss": 0,
+        "RDG": 0,
+        "T80": 0,
+        "m_q1_min": 0,
+        "max_ov_ratio": 0,
+        "final_x": 0
+      },
+      "Degree-Centrality Grey": {
+        "resilience_loss": 0,
+        "RDG": 0,
+        "T80": 0,
+        "m_q1_min": 0,
+        "max_ov_ratio": 0,
+        "final_x": 0
+      },
+      "Hyperedge Sponge Only": {
+        "resilience_loss": 0,
+        "RDG": 0,
+        "T80": 0,
+        "m_q1_min": 0,
+        "max_ov_ratio": 0,
+        "final_x": 0
+      },
+      "BCMR": {
+        "resilience_loss": 0,
+        "RDG": 0,
+        "T80": 0,
+        "m_q1_min": 0,
+        "max_ov_ratio": 0,
+        "final_x": 0
+      }
+    },
+    "trajectory_csv_max_abs_differences": {
+      "t": 0,
+      "x_mean": 0,
+      "m_mean": 0,
+      "m_Q1": 0,
+      "m_Q2": 0,
+      "m_Q3": 0,
+      "m_Q4": 0,
+      "m_Q5": 0,
+      "ov_max": 0
+    },
+    "district_csv_max_abs_differences": {
+      "m_post_unc": 0,
+      "m_post_deg": 0,
+      "m_post_bcmr": 0,
+      "lag_unc": 0,
+      "lag_bcmr": 0
+    },
+    "source_data_sha256": {
+      "ablation_sensitivity.csv": "6ea1490dab086823bed8d86ddcfb9fcbf39d411b4719ccdf6a5a5a2f75a724e8",
+      "archetype_36cities_results.csv": "87b8bed3dd3b56c280225be49fb74dbb447a62cfc28cfca1e4b1af0d679a36f3",
+      "compound_hazard_matrix.csv": "244fbd589ca25219cee611f2d118262828580dd11e99bd614ee4d6fd6dc8ea0c",
+      "cusp_2d_surface.csv": "f59afb628e3c4a9401cb507a96b9b3e8b104dbf7e0ef20e8d35542bfca79ce02",
+      "dimension_reduction_36cities.csv": "5ef6a6dda0b09af64c3241e07876b7d12a43c18700ff1905232e13846d516870",
+      "district_120_spatiotemporal.csv": "f11bc3b107e764c54dc63164e3f84ac58295a150490309f868bebd0d8ad881fb",
+      "early_warning_sscsdi.csv": "fc5cf9f5b62ca225fadeafcffc172106ce038c0dafd16b6b5f6eae9b5e1fa922",
+      "empirical_36cities_parameters.csv": "9101b527d9703703368ba1b7ce4cc28c9cb6705f53d7a298543f5612c960426a",
+      "equity_quintiles_lorenz.csv": "552764fb0474746597db2508e7ffce35a53145784c65e90ac7378e575b724078",
+      "intervention_pareto.csv": "c1b4d6bc91d8a376260c34653ecfce373074d0bda3ca43a4892d46a47cabb2b5",
+      "nyc_59_community_districts_empirical.csv": "eef660f5f99c10f1f5b06798d2804842edd35539ac06b568e0305039f7400567",
+      "nyc_59cd_spatiotemporal.csv": "f11bc3b107e764c54dc63164e3f84ac58295a150490309f868bebd0d8ad881fb",
+      "phase_diagram_hysteresis.csv": "2a040622aa8b54d592d45b01f9c913071118e98e5753cbab9900d5353393bbe4",
+      "policy_bcr_scenarios.csv": "f786d6c2ced902dc9bd6765d9336ad6b8268862cc8e3882cf207113f27f0288b",
+      "sponge_bcmr_synergy.csv": "96716e7c9a4a2412d2f577161530bb3e282bb50606be379a9d4642053f0aab26",
+      "summary_metrics.json": "5758dab91b6ce8c3bf01e09d395d63aea9e9b8143b9375d74b5bf8713691dce1"
+    },
+    "scope": "All pipeline experiments recomputed. Timestep convergence established only for the three named main NYC strategies; EWS and steady-state solvers retain separately documented algorithms."
+  },
+  "software": {
+    "numpy": "2.5.3",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "Pillow": "12.3.0"
+  }
+}
